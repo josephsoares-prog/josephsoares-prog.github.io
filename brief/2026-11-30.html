@@ -318,4 +318,24 @@ h1{font-family:'Oswald',sans-serif;text-transform:uppercase;font-weight:600;marg
       </div>
     </article>
 
-<!--CB_APPEND_MARKER-->
+
+
+<p style="margin:30px 0 0;font-size:13px;color:var(--text-light);opacity:.75" data-en="Compiled from primary reporting across North America, Europe, the Middle East and Asia, cross-checked against outlet sources and targeted web search. Ranked by decision impact, not by section. Every item links to its originating source." data-fr="Compilé à partir de reportages de première main en Amérique du Nord, en Europe, au Moyen-Orient et en Asie, recoupés avec les sources d&#x2019;origine et des recherches web ciblées. Classé par impact décisionnel, non par rubrique. Chaque entrée renvoie à sa source d&#x2019;origine.">Compiled from primary reporting across North America, Europe, the Middle East and Asia, cross-checked against outlet sources and targeted web search. Ranked by decision impact, not by section. Every item links to its originating source.</p>
+<section class="ci-capture" style="max-width:720px;margin:36px auto;text-align:center;padding:28px 22px;background:#072244;border:1px solid rgba(212,175,55,.25);border-radius:6px">
+<h2 style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:22px;color:#E6C860;margin:0 0 8px" data-en="Get the Brief before the market opens" data-fr="Recevez le Brief avant l'ouverture des marchés">Get the Brief before the market opens</h2>
+<p style="color:rgba(242,239,233,.78);margin:0 0 16px;font-size:16px" data-en="The Corridor Brief, in your inbox every morning — the day ranked by consequence, five minutes flat. Free." data-fr="Le Brief Corridor, dans votre boîte courriel chaque matin — la journée classée par conséquence, en cinq minutes. Gratuit.">The Corridor Brief, in your inbox every morning — the day ranked by consequence, five minutes flat. Free.</p>
+<a class="ci-capture-btn" href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=subscribe" style="display:inline-block;text-decoration:none" data-en="Send me the Brief" data-fr="Envoyez-moi le Brief">Send me the Brief</a><p class="ci-capture-msg" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script>
+function setLang(l){document.documentElement.lang=l;
+ document.querySelectorAll('[data-'+l+']').forEach(function(n){var v=n.getAttribute('data-'+l);if(v)n.innerHTML=v;});
+ document.querySelectorAll('[data-'+l+'-ph]').forEach(function(n){var v=n.getAttribute('data-'+l+'-ph');if(v)n.setAttribute('placeholder',v);});
+ document.querySelectorAll('[data-'+l+'-href]').forEach(function(n){var v=n.getAttribute('data-'+l+'-href');if(v)n.setAttribute('href',v);});
+ document.querySelectorAll('.lang-buttons button').forEach(function(b){b.classList.toggle('active',b.textContent.trim().toLowerCase()===l);});
+ try{localStorage.setItem('js-lang',l);}catch(e){}}
+try{var s=localStorage.getItem('js-lang');if(s==='fr')setLang('fr');}catch(e){}
+</script>
+<script id="ci-capture-js">
+document.addEventListener('submit',function(e){var f=e.target;if(!(f.classList&&f.classList.contains('ci-capture-form')))return;e.preventDefault();var msg=f.parentNode.querySelector('.ci-capture-msg'),btn=f.querySelector('button');var done=f.getAttribute('data-msg')||'Thank you &#x2014; check your inbox to confirm your subscription.';if(btn){btn.disabled=true;btn.dataset.t=btn.textContent;btn.textContent='&#x2026;';}fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){return r.ok?r.json().catch(function(){return{};}):Promise.reject();}).then(function(){if(msg)msg.textContent=done;f.reset();if(btn){btn.disabled=false;btn.textContent=btn.dataset.t||'Subscribe';}}).catch(function(){f.submit();});});
+</script>
