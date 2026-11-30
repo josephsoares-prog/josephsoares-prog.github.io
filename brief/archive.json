@@ -1,5 +1,14 @@
 [
     {
+        "date": "2026-11-30",
+        "long_en": "Monday, 30 November 2026",
+        "long_fr": "lundi 30 novembre 2026",
+        "count": 21,
+        "lead_en": "Nvidia’s Huang Faces Congress This Week as Reinstatement Fallout Triggers Bipartisan Revolt Over Chip Security",
+        "lead_fr": "Huang de Nvidia devant le Congrès cette semaine, sa réintégration provoquant une révolte bipartisane sur la sécurité des puces",
+        "url": "/brief/2026-11-30.html"
+    },
+    {
         "date": "2026-11-28",
         "long_en": "Saturday, 28 November 2026",
         "long_fr": "samedi 28 novembre 2026",
@@ -52,14 +61,5 @@
         "lead_en": "Nvidia Posts a Record $115.8 Billion Quarter as the AI Boom Outruns Its Own Boardroom Crisis",
         "lead_fr": "Nvidia affiche un trimestre record de 115,8 milliards de dollars, le boom de l’IA dépassant sa propre crise de gouvernance",
         "url": "/brief/2026-11-22.html"
-    },
-    {
-        "date": "2026-11-20",
-        "long_en": "Friday, 20 November 2026",
-        "long_fr": "vendredi 20 novembre 2026",
-        "count": 18,
-        "lead_en": "Wall Street Sinks to a Sixth Straight Loss as the Dow Sheds 1,100 Points",
-        "lead_fr": "Wall Street essuie une sixième séance de pertes d’affilée, le Dow Jones perd 1 100 points",
-        "url": "/brief/2026-11-20.html"
     }
 ]
