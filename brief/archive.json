@@ -1,5 +1,14 @@
 [
     {
+        "date": "2026-12-01",
+        "long_en": "Tuesday, 1 December 2026",
+        "long_fr": "mardi 1er décembre 2026",
+        "count": 11,
+        "lead_en": "Nvidia’s Huang Heads to Capitol Hill as Chip-Security Scrutiny Intensifies",
+        "lead_fr": "Huang de Nvidia se rend au Capitole alors que l’examen sur la sécurité des puces s’intensifie",
+        "url": "/brief/2026-12-01.html"
+    },
+    {
         "date": "2026-11-30",
         "long_en": "Monday, 30 November 2026",
         "long_fr": "lundi 30 novembre 2026",
@@ -52,14 +61,5 @@
         "lead_en": "Israel Ends Its Rare Central Gaza Ground Operation as Families Return to Nuseirat",
         "lead_fr": "Israël met fin à sa rare opération terrestre dans le centre de Gaza, les familles retournent à Nuseirat",
         "url": "/brief/2026-11-23.html"
-    },
-    {
-        "date": "2026-11-22",
-        "long_en": "Sunday, 22 November 2026",
-        "long_fr": "dimanche 22 novembre 2026",
-        "count": 12,
-        "lead_en": "Nvidia Posts a Record $115.8 Billion Quarter as the AI Boom Outruns Its Own Boardroom Crisis",
-        "lead_fr": "Nvidia affiche un trimestre record de 115,8 milliards de dollars, le boom de l’IA dépassant sa propre crise de gouvernance",
-        "url": "/brief/2026-11-22.html"
     }
 ]
