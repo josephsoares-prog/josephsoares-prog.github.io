@@ -1,5 +1,14 @@
 [
     {
+        "date": "2026-12-02",
+        "long_en": "Wednesday, 2 December 2026",
+        "long_fr": "mercredi 2 décembre 2026",
+        "count": 13,
+        "lead_en": "Nvidia’s Huang Tells Congress He Didn’t Believe Alleged Chinese Spy Was a Spy",
+        "lead_fr": "Huang de Nvidia témoigne devant le Congrès sur des allégations d’espionnage",
+        "url": "/brief/2026-12-02.html"
+    },
+    {
         "date": "2026-12-01",
         "long_en": "Tuesday, 1 December 2026",
         "long_fr": "mardi 1er décembre 2026",
@@ -52,14 +61,5 @@
         "lead_en": "Nvidia's Board Reinstates Jensen Huang as CEO, Citing Government Input on National Security",
         "lead_fr": "Le conseil de Nvidia réintègre Jensen Huang comme PDG, invoquant l'avis du gouvernement sur la sécurité nationale",
         "url": "/brief/2026-11-24.html"
-    },
-    {
-        "date": "2026-11-23",
-        "long_en": "Monday, 23 November 2026",
-        "long_fr": "lundi 23 novembre 2026",
-        "count": 18,
-        "lead_en": "Israel Ends Its Rare Central Gaza Ground Operation as Families Return to Nuseirat",
-        "lead_fr": "Israël met fin à sa rare opération terrestre dans le centre de Gaza, les familles retournent à Nuseirat",
-        "url": "/brief/2026-11-23.html"
     }
 ]
