@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "long_en": "Friday, 4 December 2026",
+    "long_fr": "vendredi 4 décembre 2026",
+    "count": 13,
+    "lead_en": "OpenAI Revenue Shortfall Report Triggers Global AI Stock Sell-Off",
+    "lead_fr": "Un rapport sur le manque à gagner d’OpenAI déclenche une vente massive mondiale des valeurs liées à l’IA",
+    "url": "/brief/2026-12-04.html"
+  },
+  {
     "date": "2026-12-03",
     "long_en": "Thursday, 3 December 2026",
     "long_fr": "jeudi 3 décembre 2026",
@@ -52,14 +61,5 @@
     "lead_en": "Altria Confirms It Is Weighing a Cash Bid for Imperial Brands",
     "lead_fr": "Altria confirme envisager une offre en espèces pour Imperial Brands",
     "url": "/brief/2026-11-27.html"
-  },
-  {
-    "date": "2026-11-26",
-    "long_en": "Thursday, 26 November 2026",
-    "long_fr": "jeudi 26 novembre 2026",
-    "count": 6,
-    "lead_en": "USTR Proposes New Section 301 Tariffs on 14 Economies, Topping Out at 20% for China and Vietnam",
-    "lead_fr": "L’USTR propose de nouveaux tarifs au titre de la Section 301 visant 14 économies, plafonnés à 20 % pour la Chine et le Vietnam",
-    "url": "/brief/2026-11-26.html"
   }
 ]
