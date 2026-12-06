@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06",
+    "url": "/brief/2026-12-06.html",
+    "headlineEn": "US F-16 Goes Down Near Strait of Hormuz as Iran Claims Friendly Fire",
+    "headlineFr": "Un F-16 américain s’écrase près du détroit d’Ormuz, l’Iran évoque un tir ami",
+    "count": 12
+  },
+  {
     "date": "2026-12-05",
     "url": "/brief/2026-12-05.html",
     "headlineEn": "Nvidia Misses 10-Q Deadline as Board Probes Huang, Ex-Sales Chief Over Undisclosed Ties",
@@ -40,12 +47,5 @@
     "headlineEn": "Canada and US Reach Framework Deal on Softwood Lumber Tariffs",
     "headlineFr": "Le Canada et les États-Unis concluent un accord-cadre sur les tarifs du bois d'œuvre",
     "count": 10
-  },
-  {
-    "date": "2026-11-28",
-    "url": "/brief/2026-11-28.html",
-    "headlineEn": "Black Friday Spending Hits Record $14.2 Billion Online as AI Shopping Tools Surge",
-    "headlineFr": "Les dépenses du Black Friday atteignent un record de 14,2 milliards de dollars en ligne alors que les outils d'achat IA explosent",
-    "count": 9
   }
 ]
