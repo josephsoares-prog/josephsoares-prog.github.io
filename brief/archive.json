@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08",
+    "url": "/brief/2026-12-08.html",
+    "headlineEn": "Bitcoin’s Slide Deepens Below $42,000, Wiping Out $1 Trillion in Value as Encryption Jitters Spread",
+    "headlineFr": "Le repli du bitcoin s’aggrave sous les 42 000 $, effaçant 1 000 milliards de dollars, les craintes liées au chiffrement se propagent",
+    "count": 9
+  },
+  {
     "date": "2026-12-07",
     "url": "/brief/2026-12-07.html",
     "headlineEn": "CIA Director: Team That Captured Maduro Now Fixed on ‘The Cuba Problem’",
@@ -40,12 +47,5 @@
     "headlineEn": "OPEC+ Holds Production Steady Through Q1 as Oil Hovers Near Multi-Year Lows",
     "headlineFr": "L'OPEP+ maintient sa production stable jusqu'au premier trimestre alors que le pétrole frôle ses plus bas niveaux en plusieurs années",
     "count": 11
-  },
-  {
-    "date": "2026-12-01",
-    "url": "/brief/2026-12-01.html",
-    "headlineEn": "Fed Signals December Rate Cut as Inflation Cools to 2.3%",
-    "headlineFr": "La Fed signale une baisse de taux en décembre alors que l'inflation ralentit à 2,3 %",
-    "count": 12
   }
 ]
