@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09",
+    "url": "/brief/2026-12-09.html",
+    "headlineEn": "Fed Expected to Hike Rates to 4.00%–4.25% at Wednesday’s Meeting, Defying Trump",
+    "headlineFr": "La Fed devrait relever son taux à 4,00 %–4,25 % mercredi, au mépris de Trump",
+    "count": 14
+  },
+  {
     "date": "2026-12-08",
     "url": "/brief/2026-12-08.html",
     "headlineEn": "Bitcoin’s Slide Deepens Below $42,000, Wiping Out $1 Trillion in Value as Encryption Jitters Spread",
@@ -40,12 +47,5 @@
     "headlineEn": "Jensen Huang Resigns as Nvidia CEO Amid Undisclosed Ties Investigation",
     "headlineFr": "Jensen Huang démissionne de son poste de PDG de Nvidia dans le cadre d'une enquête sur des liens non divulgués",
     "count": 12
-  },
-  {
-    "date": "2026-12-02",
-    "url": "/brief/2026-12-02.html",
-    "headlineEn": "OPEC+ Holds Production Steady Through Q1 as Oil Hovers Near Multi-Year Lows",
-    "headlineFr": "L'OPEP+ maintient sa production stable jusqu'au premier trimestre alors que le pétrole frôle ses plus bas niveaux en plusieurs années",
-    "count": 11
   }
 ]
