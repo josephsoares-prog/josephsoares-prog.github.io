@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10",
+    "url": "/brief/2026-12-10.html",
+    "headlineEn": "Fed Raises Rates to 4.00%–4.25% in Unanimous 12-0 Vote, Warsh Says Inflation ‘Too High’",
+    "headlineFr": "La Fed relève son taux à 4,00 %–4,25 % par un vote unanime de 12 voix, Warsh juge l’inflation « trop élevée »",
+    "count": 14
+  },
+  {
     "date": "2026-12-09",
     "url": "/brief/2026-12-09.html",
     "headlineEn": "Fed Expected to Hike Rates to 4.00%–4.25% at Wednesday’s Meeting, Defying Trump",
@@ -40,12 +47,5 @@
     "headlineEn": "Nvidia Board Launches Independent Probe of Jensen Huang as Senate Hearing Looms",
     "headlineFr": "Le conseil de Nvidia lance une enquête indépendante sur Jensen Huang à l'approche d'une audience au Sénat",
     "count": 13
-  },
-  {
-    "date": "2026-12-03",
-    "url": "/brief/2026-12-03.html",
-    "headlineEn": "Jensen Huang Resigns as Nvidia CEO Amid Undisclosed Ties Investigation",
-    "headlineFr": "Jensen Huang démissionne de son poste de PDG de Nvidia dans le cadre d'une enquête sur des liens non divulgués",
-    "count": 12
   }
 ]
