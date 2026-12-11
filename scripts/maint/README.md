@@ -18,6 +18,20 @@ to somewhere else.
 `sitemap.xml` is hand-curated (tiers, `changefreq`, `priority`, comments) and is
 edited by hand from that report, not regenerated.
 
+## Brief SEO rails
+
+    python3 scripts/maint/brief_seo.py . [--check]
+    python3 scripts/maint/build_feeds.py .
+
+Run after a brief is published (or in the weekly maintenance run). It gives
+each new brief a title led by its top story and a description of 155
+characters or less, appends any missing edition to `sitemap.xml` (append-only;
+the curated rest of the file is untouched), rebuilds `brief/editions.html`
+(every edition, one click from the archive), and re-adds the "Every edition"
+tab on `brief/index.html` if the publisher's rewrite drops it. Idempotent: a
+second run changes nothing. Not yet automatic: it still needs to be called by
+the publisher or a scheduled job.
+
 ## Why this exists
 
 The droplet publisher writes `/brief/YYYY-MM-DD.html` and stops. It never
