@@ -15,42 +15,81 @@ Sitemap: https://josephsoares.com/sitemap.xml
 # JSON-LD structured data is present on all key pages.
 User-agent: GPTBot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: CCBot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Applebot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: Bingbot
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
 
 User-agent: facebookexternalhit
 Allow: /
@@ -66,3 +105,6 @@ Allow: /
 # or low citation value becomes a concern.
 User-agent: Bytespider
 Allow: /
+Disallow: /welcome.html
+Disallow: /advisory.html
+Disallow: /services.html
