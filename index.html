@@ -293,7 +293,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="/index.html" class="brand" style="text-decoration:none;color:inherit">Joseph <span>Soares</span></a>
+    <a href="/" class="brand" style="text-decoration:none;color:inherit">Joseph <span>Soares</span></a>
     <button class="menutoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks" onclick="var n=this.closest('nav').querySelector('.navlinks');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
       <div class="navlinks" id="navlinks">
       
@@ -323,10 +323,10 @@
     <h1><span class="eyebrow">Strategic advisor to owners and founders</span> You&rsquo;re the one everyone turns to. <span class="i">Who do you turn to?</span></h1>
     <p class="lede">Joseph Soares served in the <b>Prime Minister&rsquo;s Office of Canada</b> and was <b>Chief of Staff in the Senate of Canada</b>. He now gives owners and founders a private room to think through the biggest calls out loud &mdash; so you decide faster, second-guess less, and the business stops needing you in every room.</p>
     <div class="ctar">
-      <a href="/chair.html?ref=home-hero" class="btn btn-gold">Apply for a conversation</a>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Book a 30-minute call</a>
       <a href="/spark.html?ref=home-hero" class="quiet">Not ready? Take the free SPARK assessment</a>
     </div>
-    <p class="ctanote">Applying takes a few minutes and commits you to nothing. SPARK takes 11 minutes; a written profile is sent to your inbox.</p>
+    <p class="ctanote">Pick a time that suits you. The call is 30 minutes by video and commits you to nothing. SPARK takes 11 minutes; a written profile is sent to your inbox.</p>
     </div>
     <div class="heroportrait">
       <img src="/images/joseph-soares-portrait.jpg?v=20260831" alt="Joseph Soares" width="800" height="667" loading="eager">
@@ -470,7 +470,7 @@
     <h2 class="h2">Some decisions shouldn&rsquo;t wait.</h2>
     <div class="ctar" style="justify-content:center">
       <a href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=subscribe" data-portal="signup" class="btn btn-gold">Subscribe to Corridor Intelligence</a>
-      <a href="/chair.html?ref=home" class="quiet">Request a conversation</a>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="quiet">Book a 30-minute call</a>
     </div>
   </div>
 </div>
@@ -484,7 +484,7 @@
       
       <a href="/book.html" style="margin-left:22px">Book</a>
       <a href="/subscribe.html">Subscribe</a>
-      <a href="/chair.html?ref=home">Request a conversation</a>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener">Book a call</a>
       <a href="/newsroom.html">Newsroom</a>
       <a href="https://www.linkedin.com/in/soaresjoseph/">LinkedIn</a>
       <a href="https://x.com/JosephSoares">X</a>
@@ -508,7 +508,7 @@
     var a=e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
     if(a.hasAttribute('data-portal')){ev('subscribe_click',{link_url:h,page:location.pathname});return;}
-    if(h.indexOf('calendar.app.google')>-1){ev('booking_click',{page:location.pathname});return;}
+    if(h.indexOf('calendar.app.google')>-1||h.indexOf('calendar.google.com/calendar/appointments')>-1){ev('booking_click',{page:location.pathname});return;}
     if(h.indexOf('/call.html')>-1){ev('call_page_click',{page:location.pathname});return;}
     if(h.indexOf('tel:')===0){ev('phone_click',{page:location.pathname});return;}
     if(h.indexOf('/book.html')>-1){ev('book_page_click',{page:location.pathname});return;}
