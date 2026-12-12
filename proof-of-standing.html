@@ -53,7 +53,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#FFFFFF;--panel:#F4F4F4;--panel2:#FFFFFF;--bone:#111111;--muted:#555555;--gold:#111111;--line:rgba(0,0,0,.14)}
+  :root{--ink:#FFFFFF;--panel:#F4F4F4;--panel2:#FFFFFF;--bone:#111111;--muted:#555555;--gold:#111111;--red:#C8102E;--line:rgba(0,0,0,.14)}
   *{margin:0;padding:0;box-sizing:border-box}
   html{overflow-x:hidden;scroll-behavior:smooth}
   body{background:var(--ink);color:var(--bone);font-family:'EB Garamond',Georgia,serif;font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100vw}
@@ -63,44 +63,44 @@
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
   .brand{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.18em;font-weight:600;font-size:15px;text-decoration:none}
   .brand span{color:#fff;opacity:.7}
-  .navcta{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:#fff;text-decoration:none;border-bottom:1px solid #fff}
-  .eyebrow{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.28em;font-size:12px;font-weight:500;color:var(--gold)}
+  .navcta{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:#fff;text-decoration:none;border-bottom:2px solid var(--red)}
+  .eyebrow{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.28em;font-size:12px;font-weight:500;color:var(--red)}
   h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;font-weight:600;line-height:1.1}
   h1{font-size:44px;margin:14px 0 18px}
   h1 .g{color:var(--gold)}
   h2{font-size:28px;margin:8px 0 18px;line-height:1.15}
   h3{font-size:20px;letter-spacing:.04em;margin-bottom:10px}
   section{padding:46px 0;border-bottom:1px solid var(--line)}
-  .hero{padding:44px 0 46px;background:#111;color:#fff}
-  .hero .eyebrow,.hero h1 .g{color:#fff}.hero .lede{color:#cfcfcf}.hero .lede b{color:#fff}.hero .cta-note{color:#bdbdbd}
-  .hero .btn-gold{background:#fff;color:#111;border-color:#fff}.hero .btn-gold:hover{background:#111;color:#fff}
+  .hero{padding:44px 0 46px;background:#111;color:#fff;border-bottom:4px solid var(--red)}
+  .hero .eyebrow,.hero h1 .g{color:var(--red)}.hero .lede{color:#cfcfcf}.hero .lede b{color:#fff}.hero .cta-note{color:#bdbdbd}
+  .hero .btn-gold:hover{background:#fff;border-color:#fff;color:#111}
   .lede{font-size:21px;color:var(--muted)}
   .lede b{color:var(--bone);font-weight:500}
   p+p{margin-top:14px}
   .btn{display:inline-block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;padding:17px 28px;border-radius:2px;border:1px solid transparent;transition:.2s;text-align:center}
-  .btn-gold{background:#111;color:#fff;border-color:#111}
-  .btn-gold:hover{background:#fff;color:#111}
+  .btn-gold{background:var(--red);color:#fff;border-color:var(--red)}
+  .btn-gold:hover{background:#111;border-color:#111;color:#fff}
   .btn-gold[disabled]{opacity:.55;cursor:default}
   .btn-block{display:block;width:100%}
   .cta-row{margin-top:26px}
   .cta-note{font-size:15px;color:var(--muted);font-style:italic;margin-top:10px}
   .pkg{background:var(--panel2);border:1px solid var(--line);border-radius:3px;padding:24px 20px;margin-top:18px}
-  .pkg.top{border:2px solid #111}
+  .pkg.top{border:2px solid #111;border-top:4px solid var(--red)}
   .pkg .tag{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--gold);margin-bottom:6px}
   .pkg ul{list-style:none;margin-top:6px}
   .pkg li{padding:7px 0 7px 22px;position:relative;border-top:1px solid var(--line)}
   .pkg li:first-child{border-top:0}
-  .pkg li:before{content:'';position:absolute;left:2px;top:17px;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+  .pkg li:before{content:'';position:absolute;left:2px;top:17px;width:8px;height:8px;background:var(--red);transform:rotate(45deg)}
   .addon{margin-top:16px;font-size:17px;color:var(--muted)}
   .who{display:grid;gap:22px;align-items:start}
-  .who img{width:100%;max-width:320px;height:auto;border-radius:3px;border:1px solid var(--line);display:block;filter:grayscale(1)}
+  .who img{width:100%;max-width:320px;height:auto;border-radius:3px;border:1px solid var(--line);display:block}
   .creds{list-style:none;margin-top:8px}
   .creds li{padding:8px 0;border-top:1px solid var(--line)}
   .creds li:first-child{border-top:0}
   .steps{list-style:none;counter-reset:s;margin-top:4px}
   .steps li{counter-increment:s;position:relative;padding:12px 0 12px 52px;border-top:1px solid var(--line)}
   .steps li:first-child{border-top:0}
-  .steps li:before{content:counter(s);position:absolute;left:0;top:10px;width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-family:'Oswald',sans-serif;font-size:17px;display:flex;align-items:center;justify-content:center}
+  .steps li:before{content:counter(s);position:absolute;left:0;top:10px;width:36px;height:36px;border:1px solid var(--red);border-radius:50%;color:var(--red);font-family:'Oswald',sans-serif;font-size:17px;display:flex;align-items:center;justify-content:center}
   .steps b{font-weight:500}
   /* form */
   label{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted);margin:20px 0 7px}
@@ -111,7 +111,7 @@
   textarea{min-height:96px;resize:vertical}
   .boxes{display:grid;gap:8px}
   .boxes label,.chk{display:flex;gap:12px;align-items:flex-start;margin:0;font-family:'EB Garamond',Georgia,serif;text-transform:none;letter-spacing:0;font-size:17px;color:var(--bone);line-height:1.4}
-  .boxes input,.chk input{margin-top:4px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--gold)}
+  .boxes input,.chk input{margin-top:4px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--red)}
   .chk{margin-top:22px;color:var(--muted);font-size:16px}
   .err{color:#b00020;font-size:16px;margin-top:12px;min-height:22px}
   .fnote{font-size:14px;color:var(--muted);font-style:italic;margin-top:14px}
