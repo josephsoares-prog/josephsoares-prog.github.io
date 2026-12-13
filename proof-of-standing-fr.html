@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Racontez votre vie dans un livre | Proof of Standing</title>
@@ -232,8 +233,6 @@
     <label for="fgoal">Qu'attendez-vous de ce livre ?</label>
     <select id="fgoal"><option value="">Choisissez</option><option>Gagner plus de clients</option><option>Donner des conférences et obtenir des médias</option><option>Lever des fonds ou siéger à des conseils</option><option>Renforcer ma réputation</option><option>Autre</option></select>
 
-    <label for="fpkg">Quelle formule vous intéresse le plus ?</label>
-    <select id="fpkg"><option value="">Choisissez</option><option>Foundation</option><option>Authority</option><option>Je ne sais pas encore</option></select>
 
     <label for="fbudget">Quel investissement envisagez-vous ? <i>(dollars américains)</i></label>
     <select id="fbudget"><option value="">Choisissez</option>
@@ -416,17 +415,17 @@
     var known=$('fknown').value.trim();
     var bucket=turned?'pos-thanks':'pos-call';
     var summary='PROOF OF STANDING BOOKING FORM | ROUTE: '+(turned?'thank-you page (under $10,000)':'calendar')+
-      ' | PACKAGE: '+v('fpkg')+' | BUDGET: '+v('fbudget')+' | START: '+v('fwhen')+
+      ' | BUDGET: '+v('fbudget')+' | START: '+v('fwhen')+
       ' | COMPANY/ROLE: '+(co||'-')+' | DESCRIBES: '+v('fwho')+' | GOAL: '+v('fgoal')+
       ' | HAS: '+(assets.join(', ')||'-')+' | KNOWN FOR: '+(known||'-')+' | HEARD VIA: '+v('fheard')+
       ' | PHONE: '+phone+' | SMS/EMAIL CONSENT: '+($('fconsent').checked?'yes':'no');
     var p={
       form_type:'pos_booking',form_version:'pos-2026-12-12',
       name:name,email:email,phone:phone,company_role:co,describes:v('fwho'),goal:v('fgoal'),
-      package:v('fpkg'),budget:v('fbudget'),start:v('fwhen'),assets:assets.join(', '),known_for:known,heard:v('fheard'),
+      budget:v('fbudget'),start:v('fwhen'),assets:assets.join(', '),known_for:known,heard:v('fheard'),
       consent_sms_email:$('fconsent').checked?'yes':'no',route:turned?'thanks':'calendar',
       /* keys the existing Make notification and lead log already read */
-      q1:'PROOF OF STANDING: '+v('fpkg')+' | BUDGET: '+v('fbudget'),
+      q1:'PROOF OF STANDING | BUDGET: '+v('fbudget'),
       q2:'GOAL: '+v('fgoal')+' | DESCRIBES: '+v('fwho'),
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
@@ -439,7 +438,7 @@
     };
     $('submit').disabled=true;
     try{fetch(WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p),keepalive:true}).catch(function(){});}catch(e){}
-    ev('generate_lead',{lead_route:bucket,lead_path:v('fpkg'),lead_start:v('fwhen'),ref:ref});
+    ev('generate_lead',{lead_route:bucket,lead_path:v('fbudget'),lead_start:v('fwhen'),ref:ref});
     if(!turned)ev('qualified_lead',{lead_start:v('fwhen'),ref:ref});
     $('f').hidden=true;
     if(turned){$('thanks').hidden=false;}
