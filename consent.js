@@ -162,6 +162,7 @@
   }
 
   function toggleHTML() {
+    if (document.querySelector('meta[name="no-lang-toggle"]')) return ""; /* page opts out (e.g. auto-language pages) */
     var target = IS_FR ? altPath("en") : (altPath("fr-CA") || altPath("fr"));
     if (!target) return "";
     var label = IS_FR ? "EN" : "FR";
