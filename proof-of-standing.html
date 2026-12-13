@@ -7,6 +7,7 @@
 
 
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Your Life into a Book | Proof of Standing</title>
@@ -167,6 +168,7 @@
     .book h2{font-size:34px}.formcard{padding:32px 34px}
     section.s h2{font-size:42px}
     .pkgs{grid-template-columns:1fr 1fr}
+    .pkg.legacy{grid-column:1/-1}
     .who{grid-template-columns:300px 1fr;gap:34px}
     .boxes{grid-template-columns:1fr 1fr}
     .btn-block{display:inline-flex;width:auto}
@@ -202,7 +204,7 @@
   <div class="offer">
     <div class="k">Private conversation</div>
     <h2>Start with a <span class="r">30-minute call</span></h2>
-    <div class="chips"><span>Recorded conversations</span><span>Written for you</span><span>Two packages</span></div>
+    <div class="chips"><span>Recorded conversations</span><span>Written for you</span><span>Three packages</span></div>
     <p><b>How it works</b>Tell us about yourself, pick a time, and we talk about the book your story could become. If it isn't a fit, we'll say so.</p>
   </div>
 
@@ -243,8 +245,9 @@
     <label for="fbudget">What investment are you considering? <i>(US dollars)</i></label>
     <select id="fbudget"><option value="">Choose one</option>
       <option value="under-10k">Under $10,000</option>
-      <option value="10k-20k">$10,000 to $20,000</option>
-      <option value="20k-plus">$20,000 or more</option>
+      <option value="10k-25k">$10,000 to $25,000</option>
+      <option value="25k-50k">$25,000 to $50,000</option>
+      <option value="50k-plus">$50,000 or more</option>
     </select>
 
     <label for="fwhen">When would you like to start?</label>
@@ -312,7 +315,7 @@
 </div></section>
 
 <section class="s"><div class="wrap center">
-  <span class="tag">Two packages</span>
+  <span class="tag">Three packages</span>
   <h2>Choose your <span class="r">package</span></h2>
   <div class="pkgs">
     <div class="pkg">
@@ -344,6 +347,14 @@
         <li>Keepsake hardcover copies for your family, in gift boxes</li>
       </ul>
     </div>
+    <div class="pkg legacy">
+      <div class="name">Legacy</div>
+      <h3>Your legacy, fully done for you</h3>
+      <ul>
+        <li>Everything in Authority</li>
+        <li>We handle every step for you, from the first conversation to the finished book in your family's hands</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
@@ -355,7 +366,7 @@
     <details><summary>Do I have to write anything?</summary><p>No. You talk, we write. You review and approve every draft before anything is published.</p></details>
     <details><summary>What if I don't like a chapter?</summary><p>We rewrite it until it sounds like you. Each chapter includes two full rounds of revisions, and nothing is published until you approve it.</p></details>
     <details><summary>How much of my time does it take?</summary><p>Mostly the recorded conversations and your reviews of each draft. We do the writing and the design.</p></details>
-    <details><summary>What's the difference between the two packages?</summary><p>Foundation gives you a shorter book as an e-book, a web page for it and a virtual podcast interview. Authority is the full story: a full-length book in print, an in-person podcast interview where we fly out to you, an audiobook, your restored photographs, a short documentary, a feature article in Forbes, Newsweek or Rolling Stone, wider publishing, an online-ready profile on Google, Bing and AI assistants, and keepsake copies for your family in gift boxes.</p></details>
+    <details><summary>What's the difference between the three packages?</summary><p>Foundation gives you a shorter book as an e-book, a web page for it and a virtual podcast interview. Authority is the full story: a full-length book in print, an in-person podcast interview where we fly out to you, an audiobook, your restored photographs, a short documentary, a feature article in Forbes, Newsweek or Rolling Stone, wider publishing, an online-ready profile on Google, Bing and AI assistants, and keepsake copies for your family in gift boxes. Legacy includes everything in Authority, and we handle every step for you.</p></details>
     <details><summary>Can I use my own photographs?</summary><p>Yes. In Authority, your photographs are restored and placed through the story.</p></details>
     <details><summary>What's the investment?</summary><p>Each package has its own price. We go through it on the call, once we understand the book you want.</p></details>
     <details><summary>What happens on the call?</summary><p>We talk about your story, who the book is for and which package fits. If it isn't a fit, we'll tell you.</p></details>
@@ -437,7 +448,7 @@
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
       q5:v('fwhen'),
-      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='10k-20k'?80:50),
+      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='50k-plus'?95:budget==='25k-50k'?90:budget==='10k-25k'?80:50),
       optin:'no',ref:ref||'proof-of-standing',lang:'en',page_url:location.href,referrer:document.referrer||'',
       utm_source:(u&&u.utm_source)||ref||'direct',utm_medium:(u&&u.utm_medium)||(ref?'site':'direct'),
       utm_campaign:(u&&u.utm_campaign)||'',utm_content:(u&&u.utm_content)||'',utm_term:(u&&u.utm_term)||'',

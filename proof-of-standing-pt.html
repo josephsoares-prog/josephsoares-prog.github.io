@@ -5,6 +5,7 @@
 
 
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transforme a sua vida num livro | Proof of Standing</title>
@@ -165,6 +166,7 @@
     .book h2{font-size:34px}.formcard{padding:32px 34px}
     section.s h2{font-size:42px}
     .pkgs{grid-template-columns:1fr 1fr}
+    .pkg.legacy{grid-column:1/-1}
     .who{grid-template-columns:300px 1fr;gap:34px}
     .boxes{grid-template-columns:1fr 1fr}
     .btn-block{display:inline-flex;width:auto}
@@ -200,7 +202,7 @@
   <div class="offer">
     <div class="k">Conversa privada</div>
     <h2>Comece com uma <span class="r">chamada de 30 minutos</span></h2>
-    <div class="chips"><span>Conversas gravadas</span><span>Escrito para si</span><span>Dois pacotes</span></div>
+    <div class="chips"><span>Conversas gravadas</span><span>Escrito para si</span><span>Três pacotes</span></div>
     <p><b>Como funciona</b>Fale-nos de si, escolha um horário e conversamos sobre o livro em que a sua história se pode tornar. Se não for para si, dizemos-lhe.</p>
   </div>
 
@@ -241,8 +243,9 @@
     <label for="fbudget">Que investimento está a considerar? <i>(dólares americanos)</i></label>
     <select id="fbudget"><option value="">Escolha uma opção</option>
       <option value="under-10k">Menos de 10.000 $</option>
-      <option value="10k-20k">De 10.000 $ a 20.000 $</option>
-      <option value="20k-plus">20.000 $ ou mais</option>
+      <option value="10k-25k">De 10.000 $ a 25.000 $</option>
+      <option value="25k-50k">De 25.000 $ a 50.000 $</option>
+      <option value="50k-plus">50.000 $ ou mais</option>
     </select>
 
     <label for="fwhen">Quando gostaria de começar?</label>
@@ -310,7 +313,7 @@
 </div></section>
 
 <section class="s"><div class="wrap center">
-  <span class="tag">Dois pacotes</span>
+  <span class="tag">Três pacotes</span>
   <h2>Escolha o seu <span class="r">pacote</span></h2>
   <div class="pkgs">
     <div class="pkg">
@@ -342,6 +345,14 @@
         <li>Exemplares de recordação em capa dura para a sua família, em caixas de oferta</li>
       </ul>
     </div>
+    <div class="pkg legacy">
+      <div class="name">Legacy</div>
+      <h3>O seu legado, totalmente feito por si</h3>
+      <ul>
+        <li>Tudo o que inclui o Authority</li>
+        <li>Tratamos de cada passo por si, da primeira conversa ao livro terminado nas mãos da sua família</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
@@ -353,7 +364,7 @@
     <details><summary>Tenho de escrever alguma coisa?</summary><p>Não. Você fala, nós escrevemos. Revê e aprova cada versão antes de qualquer publicação.</p></details>
     <details><summary>E se não gostar de um capítulo?</summary><p>Reescrevemo-lo até soar a si. Cada capítulo inclui duas rondas completas de revisão, e nada é publicado sem a sua aprovação.</p></details>
     <details><summary>Quanto do meu tempo leva?</summary><p>Sobretudo as conversas gravadas e a revisão de cada versão. Nós tratamos da escrita e do design.</p></details>
-    <details><summary>Qual é a diferença entre os dois pacotes?</summary><p>O Foundation dá-lhe um livro mais curto em formato digital, uma página web e uma entrevista em podcast à distância. O Authority é a história completa: um livro impresso completo, uma entrevista em podcast presencial em que vamos ter consigo, um audiolivro, as suas fotografias restauradas, um pequeno documentário, um artigo de fundo na Forbes, Newsweek ou Rolling Stone, uma divulgação mais ampla, uma presença online cuidada no Google, no Bing e em assistentes de IA, e exemplares de recordação para a sua família em caixas de oferta.</p></details>
+    <details><summary>Qual é a diferença entre os três pacotes?</summary><p>O Foundation dá-lhe um livro mais curto em formato digital, uma página web e uma entrevista em podcast à distância. O Authority é a história completa: um livro impresso completo, uma entrevista em podcast presencial em que vamos ter consigo, um audiolivro, as suas fotografias restauradas, um pequeno documentário, um artigo de fundo na Forbes, Newsweek ou Rolling Stone, uma divulgação mais ampla, uma presença online cuidada no Google, no Bing e em assistentes de IA, e exemplares de recordação para a sua família em caixas de oferta. O Legacy inclui tudo o que inclui o Authority, e tratamos de cada passo por si.</p></details>
     <details><summary>Posso usar as minhas próprias fotografias?</summary><p>Sim. No Authority, as suas fotografias são restauradas e integradas na história.</p></details>
     <details><summary>Qual é o investimento?</summary><p>Cada pacote tem o seu preço. Falamos disso na chamada, quando percebermos o livro que quer.</p></details>
     <details><summary>O que acontece na chamada?</summary><p>Falamos da sua história, de para quem é o livro e de que pacote lhe convém. Se não for para si, dizemos-lhe.</p></details>
@@ -435,7 +446,7 @@
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
       q5:v('fwhen'),
-      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='10k-20k'?80:50),
+      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='50k-plus'?95:budget==='25k-50k'?90:budget==='10k-25k'?80:50),
       optin:'no',ref:ref||'proof-of-standing',lang:'pt',page_url:location.href,referrer:document.referrer||'',
       utm_source:(u&&u.utm_source)||ref||'direct',utm_medium:(u&&u.utm_medium)||(ref?'site':'direct'),
       utm_campaign:(u&&u.utm_campaign)||'',utm_content:(u&&u.utm_content)||'',utm_term:(u&&u.utm_term)||'',

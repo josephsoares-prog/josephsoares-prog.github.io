@@ -5,6 +5,7 @@
 
 
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Racontez votre vie dans un livre | Proof of Standing</title>
@@ -165,6 +166,7 @@
     .book h2{font-size:34px}.formcard{padding:32px 34px}
     section.s h2{font-size:42px}
     .pkgs{grid-template-columns:1fr 1fr}
+    .pkg.legacy{grid-column:1/-1}
     .who{grid-template-columns:300px 1fr;gap:34px}
     .boxes{grid-template-columns:1fr 1fr}
     .btn-block{display:inline-flex;width:auto}
@@ -200,7 +202,7 @@
   <div class="offer">
     <div class="k">Conversation privée</div>
     <h2>Commencez par un <span class="r">appel de 30 minutes</span></h2>
-    <div class="chips"><span>Conversations enregistrées</span><span>Écrit pour vous</span><span>Deux formules</span></div>
+    <div class="chips"><span>Conversations enregistrées</span><span>Écrit pour vous</span><span>Trois formules</span></div>
     <p><b>Comment ça marche</b>Parlez-nous de vous, choisissez un moment, et nous discutons du livre que votre histoire pourrait devenir. Si ce n'est pas pour vous, nous vous le dirons.</p>
   </div>
 
@@ -241,8 +243,9 @@
     <label for="fbudget">Quel investissement envisagez-vous ? <i>(dollars américains)</i></label>
     <select id="fbudget"><option value="">Choisissez</option>
       <option value="under-10k">Moins de 10 000 $</option>
-      <option value="10k-20k">De 10 000 $ à 20 000 $</option>
-      <option value="20k-plus">20 000 $ ou plus</option>
+      <option value="10k-25k">De 10 000 $ à 25 000 $</option>
+      <option value="25k-50k">De 25 000 $ à 50 000 $</option>
+      <option value="50k-plus">50 000 $ ou plus</option>
     </select>
 
     <label for="fwhen">Quand aimeriez-vous commencer ?</label>
@@ -310,7 +313,7 @@
 </div></section>
 
 <section class="s"><div class="wrap center">
-  <span class="tag">Deux formules</span>
+  <span class="tag">Trois formules</span>
   <h2>Choisissez votre <span class="r">formule</span></h2>
   <div class="pkgs">
     <div class="pkg">
@@ -342,6 +345,14 @@
         <li>Des exemplaires reliés souvenirs pour votre famille, dans des coffrets cadeaux</li>
       </ul>
     </div>
+    <div class="pkg legacy">
+      <div class="name">Legacy</div>
+      <h3>Votre héritage, entièrement fait pour vous</h3>
+      <ul>
+        <li>Tout ce qu'inclut Authority</li>
+        <li>Nous nous occupons de chaque étape pour vous, de la première conversation jusqu'au livre terminé entre les mains de votre famille</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
@@ -353,7 +364,7 @@
     <details><summary>Dois-je écrire quelque chose ?</summary><p>Non. Vous parlez, nous écrivons. Vous relisez et approuvez chaque version avant toute publication.</p></details>
     <details><summary>Et si un chapitre ne me plaît pas ?</summary><p>Nous le réécrivons jusqu'à ce qu'il vous ressemble. Chaque chapitre comprend deux séries complètes de révisions, et rien n'est publié sans votre approbation.</p></details>
     <details><summary>Combien de temps cela me demande-t-il ?</summary><p>Surtout les conversations enregistrées et la relecture de chaque version. Nous nous chargeons de l'écriture et de la conception.</p></details>
-    <details><summary>Quelle est la différence entre les deux formules ?</summary><p>Foundation vous donne un livre plus court en version numérique, une page web et une entrevue balado à distance. Authority, c'est l'histoire complète : un livre imprimé complet, une entrevue balado en personne où nous venons jusqu'à vous, un livre audio, vos photos restaurées, un court documentaire, un article de fond dans Forbes, Newsweek ou Rolling Stone, une diffusion plus large, une présence en ligne soignée sur Google, Bing et les assistants IA, et des exemplaires souvenirs pour votre famille dans des coffrets cadeaux.</p></details>
+    <details><summary>Quelle est la différence entre les trois formules ?</summary><p>Foundation vous donne un livre plus court en version numérique, une page web et une entrevue balado à distance. Authority, c'est l'histoire complète : un livre imprimé complet, une entrevue balado en personne où nous venons jusqu'à vous, un livre audio, vos photos restaurées, un court documentaire, un article de fond dans Forbes, Newsweek ou Rolling Stone, une diffusion plus large, une présence en ligne soignée sur Google, Bing et les assistants IA, et des exemplaires souvenirs pour votre famille dans des coffrets cadeaux. Legacy comprend tout ce qu'inclut Authority, et nous nous occupons de chaque étape pour vous.</p></details>
     <details><summary>Puis-je utiliser mes propres photos ?</summary><p>Oui. Avec Authority, vos photos sont restaurées et intégrées au récit.</p></details>
     <details><summary>Quel est l'investissement ?</summary><p>Chaque formule a son propre prix. Nous en parlons lors de l'appel, une fois que nous comprenons le livre que vous voulez.</p></details>
     <details><summary>Que se passe-t-il pendant l'appel ?</summary><p>Nous parlons de votre histoire, de qui le livre s'adresse et de la formule qui vous convient. Si ce n'est pas pour vous, nous vous le dirons.</p></details>
@@ -435,7 +446,7 @@
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
       q5:v('fwhen'),
-      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='10k-20k'?80:50),
+      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='50k-plus'?95:budget==='25k-50k'?90:budget==='10k-25k'?80:50),
       optin:'no',ref:ref||'proof-of-standing',lang:'fr',page_url:location.href,referrer:document.referrer||'',
       utm_source:(u&&u.utm_source)||ref||'direct',utm_medium:(u&&u.utm_medium)||(ref?'site':'direct'),
       utm_campaign:(u&&u.utm_campaign)||'',utm_content:(u&&u.utm_content)||'',utm_term:(u&&u.utm_term)||'',
