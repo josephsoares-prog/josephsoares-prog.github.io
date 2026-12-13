@@ -6,6 +6,7 @@
 
 
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transforme a sua vida num livro | Proof of Standing</title>
@@ -157,6 +158,13 @@
   .logo{width:230px;height:auto;color:#fff}
   .video{margin:26px auto 0;max-width:680px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6)}
   .video video{width:100%;height:100%;object-fit:cover;display:block}
+  .video{position:relative}
+  .vplay{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;margin:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.45))}
+  .vplay[hidden]{display:none}
+  .vplay-b{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;font:700 20px Poppins,Inter,Arial,sans-serif;padding:16px 28px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .15s}
+  .vplay:hover .vplay-b,.vplay:focus-visible .vplay-b{transform:scale(1.05);background:var(--red2)}
+  .vplay-i{font-size:18px;line-height:1}
+  @media(max-width:520px){.vplay-b{font-size:17px;padding:13px 22px}}
   .vph{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:radial-gradient(circle at 50% 40%,rgba(224,17,43,.35),#000 70%)}
   .vph span{font:800 22px Poppins,sans-serif}
   .vph small{color:var(--muted);font-size:13px}
@@ -198,7 +206,7 @@
   <h1>Transforme a sua vida num <span class="r">livro</span></h1>
   <p class="sub">Viveu uma história que merece ser guardada. Você fala, nós escrevemo-la com a sua voz, e deixa à sua família um livro que vai guardar.</p>
 
-  <div class="video" id="video"><video src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JmjjWmbDoTEu3BssbaAsWtqRHJ/618b538c-d126-4cd6-a601-c1bdefe12f60.mp4" autoplay muted loop playsinline controls preload="metadata" aria-label="Transforme a sua vida num livro, curta-metragem"></video></div>
+  <div class="video" id="video"><video src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JmjjWmbDoTEu3BssbaAsWtqRHJ/618b538c-d126-4cd6-a601-c1bdefe12f60.mp4" playsinline preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3JmjjWmbDoTEu3BssbaAsWtqRHJ/5d80487b-af3c-4ed0-ac5f-eb882181ebfe.jpg" aria-label="Transforme a sua vida num livro, curta-metragem"></video><button type="button" class="vplay" id="vplay"><span class="vplay-b"><span class="vplay-i" aria-hidden="true">&#9654;</span>Ver com som</span></button></div>
 
   <div class="offer">
     <div class="k">Conversa privada</div>
@@ -465,4 +473,5 @@
   $('bookbtn').addEventListener('click',function(){ev('booking_click',{page:location.pathname});});
 })();
 </script>
+<script>(function(){var b=document.getElementById("vplay");if(!b)return;var v=b.parentNode.querySelector("video");b.addEventListener("click",function(){v.muted=false;try{v.currentTime=0}catch(e){}v.controls=true;b.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){b.hidden=false})});v.addEventListener("play",function(){b.hidden=true;v.controls=true});v.addEventListener("ended",function(){b.hidden=false;v.controls=false})})();</script>
 </body></html>
