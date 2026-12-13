@@ -111,7 +111,8 @@
   var FOOTER_HTML =
     '<div class="wrap">' +
     '<div class="disc">' +
-    '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span></div>' +
+    '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span>' +
+    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Related sites: <a href="https://ibprom.com/">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Capital Corridor Campus</a> &middot; <a href="https://proofofstanding.com/">Proof of Standing</a></span></div>' +
     '<div class="soc ci-soc">' +
     '<div class="ci-socrow">' +
     '<a href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1" title="Corridor Intelligence &mdash; English channel">YouTube (EN)</a>' +
@@ -131,7 +132,8 @@
   var FOOTER_HTML_FR =
     '<div class="wrap">' +
     '<div class="disc">' +
-    '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span></div>' +
+    '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span>' +
+    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Sites associ&eacute;s : <a href="https://ibprom.com/index-fr.html">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Campus du Corridor de la Capitale</a> &middot; <a href="https://proofofstanding.com/proof-of-standing-fr.html">Proof of Standing</a></span></div>' +
     '<div class="soc ci-soc">' +
     '<div class="ci-socrow">' +
     '<a href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1" title="Le Corridor Intelligence &mdash; cha&icirc;ne fran&ccedil;aise">YouTube (fran&ccedil;ais)</a>' +
