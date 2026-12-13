@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <script>(function(){try{if(/[?&]lang=/.test(location.search))return;var L=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);var m={fr:'proof-of-standing-fr.html',es:'proof-of-standing-es.html',pt:'proof-of-standing-pt.html'};if(m[L])location.replace('/'+m[L]+location.search+location.hash);}catch(e){}})();</script>
 
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Your Life into a Book | Proof of Standing</title>
@@ -238,10 +239,9 @@
 
     <label for="fbudget">What investment are you considering? <i>(US dollars)</i></label>
     <select id="fbudget"><option value="">Choose one</option>
-      <option value="under-9997">Under $9,997</option>
-      <option value="9997-20k">$9,997 to $20,000</option>
+      <option value="under-10k">Under $10,000</option>
+      <option value="10k-20k">$10,000 to $20,000</option>
       <option value="20k-plus">$20,000 or more</option>
-      <option value="unsure">Not sure yet</option>
     </select>
 
     <label for="fwhen">When would you like to start?</label>
@@ -386,8 +386,8 @@
   var WEBHOOK='https://hook.us2.make.com/u4r6ybl4vm325lk8y6ks143wxh204uoy';
   /* Google Calendar appointment schedule "Proof of Standing: 30-minute call" on j@josephsoares.com */
   var BOOKING_URL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT';
-  /* Budgets under US$9,997 (the Foundation price) go to the thank-you page (Joseph, Dec 12 2026). */
-  var TURN_AWAY={'under-9997':true};
+  /* Budgets under US$10,000 go to the thank-you page; no 'not sure' choice (Joseph, Dec 12 2026). */
+  var TURN_AWAY={'under-10k':true};
 
   var qs=new URLSearchParams(location.search);
   var ref=(qs.get('ref')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,40);
@@ -417,7 +417,7 @@
     var v=function(id){return $(id).value?sel(id):'-';};
     var known=$('fknown').value.trim();
     var bucket=turned?'pos-thanks':'pos-call';
-    var summary='PROOF OF STANDING BOOKING FORM | ROUTE: '+(turned?'thank-you page (under $9,997)':'calendar')+
+    var summary='PROOF OF STANDING BOOKING FORM | ROUTE: '+(turned?'thank-you page (under $10,000)':'calendar')+
       ' | PACKAGE: '+v('fpkg')+' | BUDGET: '+v('fbudget')+' | START: '+v('fwhen')+
       ' | COMPANY/ROLE: '+(co||'-')+' | DESCRIBES: '+v('fwho')+' | GOAL: '+v('fgoal')+
       ' | HAS: '+(assets.join(', ')||'-')+' | KNOWN FOR: '+(known||'-')+' | HEARD VIA: '+v('fheard')+
@@ -433,7 +433,7 @@
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
       q5:v('fwhen'),
-      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='9997-20k'?80:budget==='unsure'?60:50),
+      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='10k-20k'?80:50),
       optin:'no',ref:ref||'proof-of-standing',lang:'en',page_url:location.href,referrer:document.referrer||'',
       utm_source:(u&&u.utm_source)||ref||'direct',utm_medium:(u&&u.utm_medium)||(ref?'site':'direct'),
       utm_campaign:(u&&u.utm_campaign)||'',utm_content:(u&&u.utm_content)||'',utm_term:(u&&u.utm_term)||'',

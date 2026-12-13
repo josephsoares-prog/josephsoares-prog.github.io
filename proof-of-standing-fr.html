@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
+
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Racontez votre vie dans un livre | Proof of Standing</title>
@@ -236,10 +237,9 @@
 
     <label for="fbudget">Quel investissement envisagez-vous ? <i>(dollars américains)</i></label>
     <select id="fbudget"><option value="">Choisissez</option>
-      <option value="under-9997">Moins de 9 997 $</option>
-      <option value="9997-20k">De 9 997 $ à 20 000 $</option>
+      <option value="under-10k">Moins de 10 000 $</option>
+      <option value="10k-20k">De 10 000 $ à 20 000 $</option>
       <option value="20k-plus">20 000 $ ou plus</option>
-      <option value="unsure">Je ne sais pas encore</option>
     </select>
 
     <label for="fwhen">Quand aimeriez-vous commencer ?</label>
@@ -384,8 +384,8 @@
   var WEBHOOK='https://hook.us2.make.com/u4r6ybl4vm325lk8y6ks143wxh204uoy';
   /* Google Calendar appointment schedule "Proof of Standing: 30-minute call" on j@josephsoares.com */
   var BOOKING_URL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT';
-  /* Budgets under US$9,997 (the Foundation price) go to the thank-you page (Joseph, Dec 12 2026). */
-  var TURN_AWAY={'under-9997':true};
+  /* Budgets under US$10,000 go to the thank-you page; no 'not sure' choice (Joseph, Dec 12 2026). */
+  var TURN_AWAY={'under-10k':true};
 
   var qs=new URLSearchParams(location.search);
   var ref=(qs.get('ref')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,40);
@@ -415,7 +415,7 @@
     var v=function(id){return $(id).value?sel(id):'-';};
     var known=$('fknown').value.trim();
     var bucket=turned?'pos-thanks':'pos-call';
-    var summary='PROOF OF STANDING BOOKING FORM | ROUTE: '+(turned?'thank-you page (under $9,997)':'calendar')+
+    var summary='PROOF OF STANDING BOOKING FORM | ROUTE: '+(turned?'thank-you page (under $10,000)':'calendar')+
       ' | PACKAGE: '+v('fpkg')+' | BUDGET: '+v('fbudget')+' | START: '+v('fwhen')+
       ' | COMPANY/ROLE: '+(co||'-')+' | DESCRIBES: '+v('fwho')+' | GOAL: '+v('fgoal')+
       ' | HAS: '+(assets.join(', ')||'-')+' | KNOWN FOR: '+(known||'-')+' | HEARD VIA: '+v('fheard')+
@@ -431,7 +431,7 @@
       q3:'PHONE: '+phone+' | COMPANY/ROLE: '+(co||'-'),
       q4:'HAS: '+(assets.join(', ')||'-')+' | HEARD VIA: '+v('fheard'),
       q5:v('fwhen'),
-      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='9997-20k'?80:budget==='unsure'?60:50),
+      open_answer:summary,bucket:bucket,priority:turned?5:(budget==='20k-plus'?90:budget==='10k-20k'?80:50),
       optin:'no',ref:ref||'proof-of-standing',lang:'fr',page_url:location.href,referrer:document.referrer||'',
       utm_source:(u&&u.utm_source)||ref||'direct',utm_medium:(u&&u.utm_medium)||(ref?'site':'direct'),
       utm_campaign:(u&&u.utm_campaign)||'',utm_content:(u&&u.utm_content)||'',utm_term:(u&&u.utm_term)||'',
