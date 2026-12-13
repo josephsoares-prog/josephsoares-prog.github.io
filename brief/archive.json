@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-13",
+        "url": "/brief/2026-12-13.html",
+        "headlineEn": "Zaporizhzhia Bus Strike Kills 27 as Trump Unveils Holiday Ceasefires and 3,404-Prisoner Swap",
+        "headlineFr": "La frappe sur des autobus à Zaporijjia fait 27 morts, Trump dévoile des cessez-le-feu des fêtes et un échange de 3 404 prisonniers",
+        "count": 11
+    },
+    {
         "date": "2026-12-12",
         "url": "/brief/2026-12-12.html",
         "headlineEn": "Supreme Court Strikes Down Trump’s IEEPA Tariffs in 6-3 Ruling, Nearly Every Levy Exposed",
@@ -40,12 +47,5 @@
         "headlineEn": "US F-16 Goes Down Near Strait of Hormuz as Iran Claims Friendly Fire",
         "headlineFr": "Un F-16 américain s’écrase près du détroit d’Ormuz, l’Iran évoque un tir ami",
         "count": 12
-    },
-    {
-        "date": "2026-12-05",
-        "url": "/brief/2026-12-05.html",
-        "headlineEn": "Nvidia Misses 10-Q Deadline as Board Probes Huang, Ex-Sales Chief Over Undisclosed Ties",
-        "headlineFr": "Nvidia rate l’échéance de son rapport trimestriel alors que le conseil enquête sur Huang et un ex-dirigeant des ventes pour liens non divulgués",
-        "count": 10
     }
 ]
