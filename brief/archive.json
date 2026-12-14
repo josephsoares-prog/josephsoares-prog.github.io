@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-14",
+        "url": "/brief/2026-12-14.html",
+        "headlineEn": "G20 Opens in Miami as Xi Arrives for Fourth Trump Meeting of 2026, Trade Truce in Focus",
+        "headlineFr": "Le G20 s’ouvre à Miami, Xi arrive pour sa quatrième rencontre avec Trump en 2026, la trêve commerciale au centre des discussions",
+        "count": 12
+    },
+    {
         "date": "2026-12-13",
         "url": "/brief/2026-12-13.html",
         "headlineEn": "Zaporizhzhia Bus Strike Kills 27 as Trump Unveils Holiday Ceasefires and 3,404-Prisoner Swap",
@@ -40,12 +47,5 @@
         "headlineEn": "CIA Director: Team That Captured Maduro Now Fixed on ‘The Cuba Problem’",
         "headlineFr": "Le directeur de la CIA : l’équipe qui a capturé Maduro se concentre désormais sur « le problème cubain »",
         "count": 10
-    },
-    {
-        "date": "2026-12-06",
-        "url": "/brief/2026-12-06.html",
-        "headlineEn": "US F-16 Goes Down Near Strait of Hormuz as Iran Claims Friendly Fire",
-        "headlineFr": "Un F-16 américain s’écrase près du détroit d’Ormuz, l’Iran évoque un tir ami",
-        "count": 12
     }
 ]
