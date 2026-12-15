@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-15",
+        "url": "/brief/2026-12-15.html",
+        "headlineEn": "Trump and Xi Head Into Decisive G20 Dinner as AI Governance Joins Trade Truce on the Agenda",
+        "headlineFr": "Trump et Xi s’apprêtent à un dîner décisif au G20, la gouvernance de l’IA s’ajoutant à la trêve commerciale à l’ordre du jour",
+        "count": 12
+    },
+    {
         "date": "2026-12-14",
         "url": "/brief/2026-12-14.html",
         "headlineEn": "G20 Opens in Miami as Xi Arrives for Fourth Trump Meeting of 2026, Trade Truce in Focus",
@@ -40,12 +47,5 @@
         "headlineEn": "Bitcoin’s Slide Deepens Below $42,000, Wiping Out $1 Trillion in Value as Encryption Jitters Spread",
         "headlineFr": "Le repli du bitcoin s’aggrave sous les 42 000 $, effaçant 1 000 milliards de dollars, les craintes liées au chiffrement se propagent",
         "count": 9
-    },
-    {
-        "date": "2026-12-07",
-        "url": "/brief/2026-12-07.html",
-        "headlineEn": "CIA Director: Team That Captured Maduro Now Fixed on ‘The Cuba Problem’",
-        "headlineFr": "Le directeur de la CIA : l’équipe qui a capturé Maduro se concentre désormais sur « le problème cubain »",
-        "count": 10
     }
 ]
