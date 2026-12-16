@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-16",
+        "url": "/brief/2026-12-16.html",
+        "headlineEn": "G20 Adopts ‘Doral Declaration’ Without Brazil as China Signs On After US Trade Fight",
+        "headlineFr": "Le G20 adopte la « déclaration de Doral » sans le Brésil, la Chine se rallie après un différend commercial avec les États-Unis",
+        "count": 13
+    },
+    {
         "date": "2026-12-15",
         "url": "/brief/2026-12-15.html",
         "headlineEn": "Trump and Xi Head Into Decisive G20 Dinner as AI Governance Joins Trade Truce on the Agenda",
@@ -40,12 +47,5 @@
         "headlineEn": "Fed Expected to Hike Rates to 4.00%–4.25% at Wednesday’s Meeting, Defying Trump",
         "headlineFr": "La Fed devrait relever son taux à 4,00 %–4,25 % mercredi, au mépris de Trump",
         "count": 14
-    },
-    {
-        "date": "2026-12-08",
-        "url": "/brief/2026-12-08.html",
-        "headlineEn": "Bitcoin’s Slide Deepens Below $42,000, Wiping Out $1 Trillion in Value as Encryption Jitters Spread",
-        "headlineFr": "Le repli du bitcoin s’aggrave sous les 42 000 $, effaçant 1 000 milliards de dollars, les craintes liées au chiffrement se propagent",
-        "count": 9
     }
 ]
