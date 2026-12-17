@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-17",
+  "long_en": "Thursday, 17 December 2026",
+  "long_fr": "jeudi 17 décembre 2026",
+  "count": 18,
+  "lead_en": "Iran Escalates Hormuz Campaign, Hits Four Tankers as It Claims Control of the Strait",
+  "lead_fr": "L’Iran intensifie sa campagne dans le détroit d’Ormuz, frappe quatre pétroliers et revendique le contrôle du passage",
+  "url": "/brief/2026-12-17.html"
+ },
+ {
+  "date": "2026-12-16",
+  "long_en": "Wednesday, 16 December 2026",
+  "long_fr": "mercredi 16 décembre 2026",
+  "count": 13,
+  "lead_en": "G20 Adopts ‘Doral Declaration’ Without Brazil as China Signs On After US Trade Fight",
+  "lead_fr": "Le G20 adopte la « déclaration de Doral » sans le Brésil, la Chine se rallie après un différend commercial avec les États-Unis",
+  "url": "/brief/2026-12-16.html"
+ },
+ {
+  "date": "2026-12-15",
+  "long_en": "Tuesday, 15 December 2026",
+  "long_fr": "mardi 15 décembre 2026",
+  "count": 12,
+  "lead_en": "Trump and Xi Head Into Decisive G20 Dinner as AI Governance Joins Trade Truce on the Agenda",
+  "lead_fr": "Trump et Xi s’apprêtent à un dîner décisif au G20, la gouvernance de l’IA s’ajoutant à la trêve commerciale à l’ordre du jour",
+  "url": "/brief/2026-12-15.html"
+ },
+ {
   "date": "2026-12-14",
   "long_en": "Monday, 14 December 2026",
   "long_fr": "lundi 14 décembre 2026",
@@ -1229,7 +1256,7 @@
   "long_fr": "mardi 14 juillet 2026",
   "count": 34,
   "lead_en": "Iran strikes two UAE tankers in the Strait of Hormuz, killing a crew member",
-  "lead_fr": "L'Iran frappe deux pétroliers émiratis dans le détroit d'Ormuz, tuant un membre d'équipage",
+  "lead_fr": "Les États-Unis frappe deux pétroliers émiratis dans le détroit d'Ormuz, tuant un membre d'équipage",
   "url": "/brief/2026-07-14.html"
  }
 ]
