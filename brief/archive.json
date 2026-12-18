@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-18",
+        "url": "/brief/2026-12-18.html",
+        "headlineEn": "AI Rally Stalls as Micron’s Guidance Cools Sentiment, Record Options Expiry Looms",
+        "headlineFr": "Le rallye de l’IA s’essouffle après les prévisions prudentes de Micron, une expiration record d’options se profile",
+        "count": 15
+    },
+    {
         "date": "2026-12-17",
         "url": "/brief/2026-12-17.html",
         "headlineEn": "Iran Escalates Hormuz Campaign, Hits Four Tankers as It Claims Control of the Strait",
@@ -39,13 +46,6 @@
         "url": "/brief/2026-12-12.html",
         "headlineEn": "Supreme Court Strikes Down Trump’s IEEPA Tariffs in 6-3 Ruling, Nearly Every Levy Exposed",
         "headlineFr": "La Cour suprême invalide les tarifs IEEPA de Trump par 6 voix contre 3, presque tous les droits de douane exposés",
-        "count": 14
-    },
-    {
-        "date": "2026-12-10",
-        "url": "/brief/2026-12-10.html",
-        "headlineEn": "Fed Raises Rates to 4.00%–4.25% in Unanimous 12-0 Vote, Warsh Says Inflation ‘Too High’",
-        "headlineFr": "La Fed relève son taux à 4,00 %–4,25 % par un vote unanime de 12 voix, Warsh juge l’inflation « trop élevée »",
         "count": 14
     }
 ]
