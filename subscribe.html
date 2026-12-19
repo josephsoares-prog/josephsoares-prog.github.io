@@ -135,10 +135,29 @@
     <p class="lede"><b>Corridor Intelligence</b> is strategic analysis for entrepreneurs and business leaders &mdash; signal over noise, from someone who has sat in the rooms. Geopolitics, capital, resources, and the decisions that move them.</p>
 
     <div class="capture">
-      <!-- Ghost embeddable signup form (posts straight into Ghost members + sends confirmation email).
-           Replace this block with the exact snippet from Ghost admin → Settings → Growth → Embeddable signup form if preferred. -->
-      <a href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=subscribe" data-portal="signup" class="btn btn-gold">Subscribe free</a>
-      <p class="note">Free to join. No spam. Unsubscribe anytime. You&rsquo;ll get a confirmation email &mdash; click to confirm.</p>
+      <style>
+      .sform{display:grid;grid-template-columns:1fr 1.3fr auto;gap:10px;max-width:720px;margin-top:8px}
+      .sform label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+      .sform input{font:inherit;font-size:17px;color:#F2EFE9;background:rgba(242,239,233,.06);border:1px solid rgba(242,239,233,.22);border-radius:1px;min-height:54px;padding:12px 16px;width:100%}
+      .sform input::placeholder{color:rgba(242,239,233,.5)}
+      .sform input:focus{outline:none;border-color:#D4AF37}
+      .sform .hp{display:none}
+      .sform button{border:0;cursor:pointer}
+      @media(max-width:880px){.sform{grid-template-columns:1fr}}
+      </style>
+      <form class="sform" id="signupform" action="https://brief.josephsoares.com/chapter-one" method="get" novalidate>
+        <label for="su-name">First name</label>
+        <input id="su-name" name="first_name" type="text" autocomplete="given-name" placeholder="First name">
+        <label for="su-email">Email</label>
+        <input id="su-email" name="email" type="email" autocomplete="email" placeholder="Your email" required>
+        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="utm_source" value="josephsoares.com"><input type="hidden" name="utm_medium" value="site"><input type="hidden" name="utm_campaign" value="subscribe-page">
+        <button class="btn btn-gold" type="submit">Send me Chapter One</button>
+      </form>
+      <p class="note" id="su-msg">Start with Chapter One of Leadership Under Fire, free. Your details carry over: tick the consent box on the next screen and it is on its way. No spam. Leave any time.</p>
+      <script>
+      (function(){var f=document.getElementById('signupform');f.addEventListener('submit',function(e){var em=f.querySelector('[name=email]'),m=document.getElementById('su-msg');if(f.querySelector('[name=company_website]').value){e.preventDefault();return;}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((em.value||'').trim())){e.preventDefault();em.focus();m.textContent='Please enter a valid email address.';return;}f.querySelector('[name=company_website]').disabled=true;try{window.gtag&&gtag('event','subscribe_submit',{page:location.pathname,form:'subscribe-page'});}catch(x){}});})();
+      </script>
     </div>
 
     <div class="pillars">
@@ -160,7 +179,7 @@
   <div class="wrap">
     <div class="disc">
 <span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span>
-<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Related sites: <a href="https://ibprom.com/">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Capital Corridor Campus</a> &middot; <a href="https://proofofstanding.com/">Proof of Standing</a></span>
+<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Related companies: <a href="https://ibprom.com/">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Capital Corridor Campus</a> &middot; <a href="https://proofofstanding.com/">Proof of Standing</a></span>
     </div>
     <div class="soc">
       
