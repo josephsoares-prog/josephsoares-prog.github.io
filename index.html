@@ -6,7 +6,7 @@
 <title>Joseph Soares | Strategic Advisor to Owners &amp; Founders</title>
 <!-- Google Analytics (GA4) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','G-HNRCLZN3PK');</script>
-<script defer src="/consent.js?v=20261219a"></script>
+<script defer src="/consent.js?v=20261219b"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNRCLZN3PK"></script>
 <meta name="description" content="Strategic advisor to owners and founders. Served in the Prime Minister's Office and as Chief of Staff in the Senate of Canada during the pandemic. Apply today.">
 <link rel="canonical" href="https://josephsoares.com/">
@@ -190,6 +190,26 @@
     .btns .btn{flex:1 1 100%}
     .cred .sep{display:none}
   }
+  /* languages & right-to-left */
+  .langsel{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:40px;font-size:14px;color:var(--label)}
+  .langsel select{font:inherit;font-size:14px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:1px;padding:6px 10px;min-height:36px}
+  .langsel select option{background:var(--panel2);color:var(--bone)}
+  html[lang="ar"] body{font-family:'Noto Naskh Arabic','Geeza Pro',Tahoma,serif}
+  html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,html[lang="ar"] .eyebrow,html[lang="ar"] .btn,html[lang="ar"] .navlinks a{font-family:'Noto Kufi Arabic','Geeza Pro',Tahoma,sans-serif}
+  html[lang="ar"] *{letter-spacing:0 !important}
+  html[lang="zh"] body{font-family:'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif}
+  html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] .eyebrow,html[lang="zh"] .btn{letter-spacing:.04em !important}
+  html[dir="rtl"] .room{border-right:0;border-left:1px solid var(--line);padding:38px 0 8px 32px}
+  html[dir="rtl"] .room+.room{padding-right:32px;padding-left:32px}
+  html[dir="rtl"] .room:last-child{border-left:0}
+  html[dir="rtl"] .pull{border-left:0;padding-left:0;border-right:1px solid var(--gold);padding-right:clamp(20px,3vw,34px)}
+  html[dir="rtl"] .gets li{padding-left:0;padding-right:26px}
+  html[dir="rtl"] .gets li::before{left:auto;right:2px}
+  html[dir="rtl"] .portrait figcaption{text-align:left}
+  html[dir="rtl"] .portrait::before{inset:18px 18px -18px -18px}
+  html[dir="rtl"] .epfacade .epinner{text-align:right}
+  html[dir="rtl"] .epfacade .epplay{right:auto;left:20px}
+  @media(max-width:880px){html[dir="rtl"] .room,html[dir="rtl"] .room+.room{padding:30px 0 10px;border-left:0}}
 </style>
 <script type="application/ld+json">
 {
@@ -287,17 +307,17 @@
 </head>
 <body>
 
-<nav>
+<nav data-own-nav>
   <div class="wrap">
     <a href="/" class="brand">Joseph <span>Soares</span></a>
     <button class="menutoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks" onclick="var n=this.closest('nav').querySelector('.navlinks');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
     <div class="navlinks" id="navlinks">
-      <div class="navdrop"><a href="/intelligence.html">Intelligence</a><div class="navdrop-menu"><a href="/brief/">Briefs</a><a href="/dispatch.html">Dispatches</a></div></div>
-      <a href="/podcast.html">Podcast</a>
-      <a href="/writing.html">Writing</a>
-      <a href="/media.html">About</a>
-      <a href="/book.html">Book</a>
-      <a class="cta" href="#chapter-one">Free chapter</a>
+      <div class="navdrop"><a data-i18n="nav_intel" href="/intelligence.html">Intelligence</a><div class="navdrop-menu"><a data-i18n="nav_briefs" href="/brief/">Briefs</a><a data-i18n="nav_disp" href="/dispatch.html">Dispatches</a></div></div>
+      <a data-i18n="nav_pod" href="/podcast.html">Podcast</a>
+      <a data-i18n="nav_writ" href="/writing.html">Writing</a>
+      <a data-i18n="nav_about" href="/media.html">About</a>
+      <a data-i18n="ft_book" data-i18n="nav_book" href="/book.html">Book</a>
+      <a data-i18n="nav_free" class="cta" href="#chapter-one">Free chapter</a>
     </div>
   </div>
 </nav>
@@ -305,15 +325,15 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Strategic advisor to owners and founders</div>
-      <h1>A senior advisor for the calls you <em>can&rsquo;t</em> get wrong.</h1>
-      <p class="lead">I served in Canada&rsquo;s <b>Prime Minister&rsquo;s Office</b> during the 2008 financial crisis, and as <b>Chief of Staff in the Senate of Canada during the pandemic</b>. Today I work with a small number of owners and founders on the decisions that stay with them at night: a sale, a succession, a government file, a crisis.</p>
-      <p class="lead" style="margin-top:14px">You bring the decision. I help you see it clearly and make it once.</p>
+      <div data-i18n="hero_eb" class="eyebrow">Strategic advisor to owners and founders</div>
+      <h1 data-i18n="hero_h1">A senior advisor for the calls you <em>can&rsquo;t</em> get wrong.</h1>
+      <p data-i18n="hero_l1" class="lead">I served in Canada&rsquo;s <b>Prime Minister&rsquo;s Office</b> during the 2008 financial crisis, and as <b>Chief of Staff in the Senate of Canada during the pandemic</b>. Today I work with a small number of owners and founders on the decisions that stay with them at night: a sale, a succession, a government file, a crisis.</p>
+      <p data-i18n="hero_l2" class="lead" style="margin-top:14px">You bring the decision. I help you see it clearly and make it once.</p>
       <div class="btns">
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Book a 30-minute call</a>
-        <a href="#chapter-one" class="btn btn-line">Read Chapter One free</a>
+        <a data-i18n="btn_call" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Book a 30-minute call</a>
+        <a data-i18n="btn_ch1" href="#chapter-one" class="btn btn-line">Read Chapter One free</a>
       </div>
-      <p class="note">The call is by video, 30 minutes, and commits you to nothing.</p>
+      <p data-i18n="note_call" class="note">The call is by video, 30 minutes, and commits you to nothing.</p>
     </div>
     <figure class="portrait">
       <img src="/images/joseph-soares-portrait.jpg?v=20260831" alt="Joseph Soares" width="800" height="667" loading="eager">
@@ -324,9 +344,9 @@
 
 <div class="cred">
   <div class="wrap">
-    <span class="lab">Bylines in</span>
+    <span data-i18n="cred_lab" class="lab">Bylines in</span>
     <b>Forbes</b><span class="sep"></span><b>Newsweek</b><span class="sep"></span><b>Huffington Post</b>
-    <a href="/media.html">Full press record</a>
+    <a data-i18n="cred_press" href="/media.html">Full press record</a>
   </div>
 </div>
 
@@ -334,39 +354,39 @@
   <div class="wrap">
     <div class="cover"><img src="/images/leadership-under-fire-cover.jpg?v=20260818" width="230" height="368" loading="lazy" decoding="async" alt="Leadership Under Fire, by Joseph Soares"></div>
     <div>
-      <div class="eyebrow">Free &middot; Sent to your inbox</div>
-      <h2 class="h2">Read the first chapter of my book, free.</h2>
-      <p class="lead">Chapter One of <b>Leadership Under Fire</b> sets out the SPARK framework: how leaders hold their ground when the pressure is real. Tell me where to send it.</p>
+      <div data-i18n="su_eb" class="eyebrow">Free &middot; Sent to your inbox</div>
+      <h2 data-i18n="su_h2" class="h2">Read the first chapter of my book, free.</h2>
+      <p data-i18n="su_lead" class="lead">Chapter One of <b>Leadership Under Fire</b> sets out the SPARK framework: how leaders hold their ground when the pressure is real. Tell me where to send it.</p>
       <ul class="gets">
-        <li>Chapter One, free, the moment you confirm.</li>
-        <li>My Corridor Intelligence notes on the forces moving markets and governments.</li>
-        <li>No spam. Leave any time with one click.</li>
+        <li data-i18n="gets1">Chapter One, free, the moment you confirm.</li>
+        <li data-i18n="gets2">My Corridor Intelligence notes on the forces moving markets and governments.</li>
+        <li data-i18n="gets3">No spam. Leave any time with one click.</li>
       </ul>
-      <div class="btns" style="margin-top:26px"><a href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=home-chapter-one" class="btn btn-gold" data-portal="signup">Send me Chapter One</a></div>
-      <p class="note">One short form, then Chapter One is in your inbox. No spam. Leave any time.</p>
+      <div class="btns" style="margin-top:26px"><a data-i18n="su_btn" href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=home-chapter-one" class="btn btn-gold" data-portal="signup">Send me Chapter One</a></div>
+      <p data-i18n="su_note" class="note">One short form, then Chapter One is in your inbox. No spam. Leave any time.</p>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="eyebrow">How I help</div>
-    <h2 class="h2">Three kinds of decision I work on.</h2>
+    <div data-i18n="help_eb" class="eyebrow">How I help</div>
+    <h2 data-i18n="help_h2" class="h2">Three kinds of decision I work on.</h2>
     <div class="rooms">
       <div class="room">
         <span class="n">01</span>
-        <h3>Decisions you make once</h3>
-        <p>Buying a company, selling one, handing it on, changing direction. We work the decision through before you make it, so you only make it once.</p>
+        <h3 data-i18n="r1h">Decisions you make once</h3>
+        <p data-i18n="r1p">Buying a company, selling one, handing it on, changing direction. We work the decision through before you make it, so you only make it once.</p>
       </div>
       <div class="room">
         <span class="n">02</span>
-        <h3>Government and stakeholders</h3>
-        <p>I worked inside government for years. I help you read how it thinks, reach the people who decide, and say what they need to hear.</p>
+        <h3 data-i18n="r2h">Government and stakeholders</h3>
+        <p data-i18n="r2p">I worked inside government for years. I help you read how it thinks, reach the people who decide, and say what they need to hear.</p>
       </div>
       <div class="room">
         <span class="n">03</span>
-        <h3>Crisis and transition</h3>
-        <p>A reputation at risk, a leader who has stalled, a project going sideways. I have handled these when the stakes were national. I stay calm and I move fast.</p>
+        <h3 data-i18n="r3h">Crisis and transition</h3>
+        <p data-i18n="r3p">A reputation at risk, a leader who has stalled, a project going sideways. I have handled these when the stakes were national. I stay calm and I move fast.</p>
       </div>
     </div>
   </div>
@@ -374,14 +394,14 @@
 
 <section class="about">
   <div class="wrap">
-    <p class="pull">You built this on your own judgment. The higher you go, the fewer people will tell you <span>what they really think.</span> I will.</p>
+    <p data-i18n="pull" class="pull">You built this on your own judgment. The higher you go, the fewer people will tell you <span>what they really think.</span> I will.</p>
     <div>
-      <div class="eyebrow">Who I am</div>
-      <p class="lead" style="margin-top:20px">I run Joseph Soares &amp; Co., my advisory practice in Ottawa. I speak English, French, Portuguese and Spanish, and I have been connected to Francophone Africa for more than 35 years. I write for Forbes and Newsweek and host Corridor Intelligence.</p>
+      <div data-i18n="who_eb" class="eyebrow">Who I am</div>
+      <p data-i18n="about" class="lead" style="margin-top:20px">I run Joseph Soares &amp; Co., my advisory practice in Ottawa. I speak English, French, Portuguese and Spanish, and I have been connected to Francophone Africa for more than 35 years. I write for Forbes and Newsweek and host Corridor Intelligence.</p>
       <ul class="facts">
-        <li><b>Government</b>Prime Minister&rsquo;s Office. Chief of Staff in the Senate of Canada during the pandemic. Policy Advisor, Treasury Board. Senior Advisor, Transport Canada. Economic Analyst, Transport Canada.</li>
-        <li><b>Training</b>MBA, PMP, Adm.A.</li>
-        <li><b>Languages</b>English, French, Portuguese, Spanish.</li>
+        <li><b data-i18n="f_gov_l">Government</b><span data-i18n="f_gov">Prime Minister&rsquo;s Office. Chief of Staff in the Senate of Canada during the pandemic. Policy Advisor, Treasury Board. Senior Advisor, Transport Canada. Economic Analyst, Transport Canada.</span></li>
+        <li><b data-i18n="f_tr_l">Training</b>MBA, PMP, Adm.A.</li>
+        <li><b data-i18n="f_lang_l">Languages</b><span data-i18n="f_lang">English, French, Portuguese, Spanish.</span></li>
       </ul>
     </div>
   </div>
@@ -389,13 +409,13 @@
 
 <section>
   <div class="wrap">
-    <div class="eyebrow">Who I work with</div>
-    <h2 class="h2">People who have built something worth protecting.</h2>
+    <div data-i18n="work_eb" class="eyebrow">Who I work with</div>
+    <h2 data-i18n="work_h2" class="h2">People who have built something worth protecting.</h2>
     <div class="who">
-      <p><span>01</span>Owners one to five years from selling or handing on the business.</p>
-      <p><span>02</span>Founders and executives growing faster than their structure.</p>
-      <p><span>03</span>Buyers and investors who need access to a market and a deal-level view.</p>
-      <p><span>04</span>Leaders facing a succession, a stalled project or a gap at the top.</p>
+      <p data-i18n="w1"><span>01</span>Owners one to five years from selling or handing on the business.</p>
+      <p data-i18n="w2"><span>02</span>Founders and executives growing faster than their structure.</p>
+      <p data-i18n="w3"><span>03</span>Buyers and investors who need access to a market and a deal-level view.</p>
+      <p data-i18n="w4"><span>04</span>Leaders facing a succession, a stalled project or a gap at the top.</p>
     </div>
   </div>
 </section>
@@ -405,13 +425,13 @@
 <section class="book">
   <div class="wrap">
     <div>
-      <div class="eyebrow">The book &middot; On Amazon</div>
+      <div data-i18n="book_eb" class="eyebrow">The book &middot; On Amazon</div>
       <h2 class="h2">Leadership Under Fire</h2>
-      <p class="sub">The SPARK framework, forged in the rooms of power.</p>
-      <p class="lead">I wrote it for the decisions that don&rsquo;t allow a second draft. Start with the free chapter, or get the whole book.</p>
+      <p data-i18n="book_sub" class="sub">The SPARK framework, forged in the rooms of power.</p>
+      <p data-i18n="book_lead" class="lead">I wrote it for the decisions that don&rsquo;t allow a second draft. Start with the free chapter, or get the whole book.</p>
       <div class="btns">
-        <a href="https://www.amazon.com/dp/B0HNDZXSHK" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
-        <a href="/spark.html?ref=home-book" class="btn btn-line">Take the SPARK Assessment</a>
+        <a data-i18n="book_buy" href="https://www.amazon.com/dp/B0HNDZXSHK" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+        <a data-i18n="book_spark" href="/spark.html?ref=home-book" class="btn btn-line">Take the SPARK Assessment</a>
       </div>
     </div>
     <div class="cover"><img src="/images/leadership-under-fire-cover.jpg?v=20260818" width="230" height="368" loading="lazy" decoding="async" alt="Leadership Under Fire, by Joseph Soares"></div>
@@ -421,20 +441,20 @@
 <section class="corridor" id="subscribe">
   <div class="wrap">
     <div>
-      <div class="eyebrow">My show</div>
+      <div data-i18n="show_eb" class="eyebrow">My show</div>
       <h2 class="h2">Corridor Intelligence</h2>
-      <p class="lead">Geopolitics, capital and resources, explained for people who run things. Most people follow the news. Few understand what is actually driving it.</p>
+      <p data-i18n="show_lead" class="lead">Geopolitics, capital and resources, explained for people who run things. Most people follow the news. Few understand what is actually driving it.</p>
       <div class="btns">
-        <a href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1" class="btn btn-gold">Watch on YouTube</a>
-        <a href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1" class="btn btn-line">En fran&ccedil;ais</a>
+        <a data-i18n="show_watch" href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1" class="btn btn-gold">Watch on YouTube</a>
+        <a data-i18n="show_fr" href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1" class="btn btn-line">En fran&ccedil;ais</a>
       </div>
     </div>
     <div data-latest-episode>
       <button class="epfacade" type="button" aria-label="Play the latest Corridor Intelligence episode" onclick="var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/PAMO0G_UF1o?autoplay=1&amp;rel=0';f.title='Corridor Intelligence — latest episode';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';this.replaceWith(f);">
         <span class="epinner">
-          <span class="eplab">Latest episode</span>
+          <span data-i18n="ep_lab" class="eplab">Latest episode</span>
           <span class="eptitle">Ratio war</span>
-          <span class="epsub">Corridor Intelligence &middot; watch now</span>
+          <span data-i18n="ep_sub" class="epsub">Corridor Intelligence &middot; watch now</span>
         </span>
         <span class="epplay" aria-hidden="true"></span>
       </button>
@@ -444,11 +464,11 @@
 
 <section class="final">
   <div class="wrap">
-    <div class="eyebrow c">A conversation first</div>
-    <h2 class="h2">If a big decision is on your desk, let&rsquo;s talk.</h2>
-    <p class="lead">Thirty minutes by video. You tell me what you&rsquo;re weighing, and I tell you plainly whether I can help.</p>
+    <div data-i18n="fin_eb" class="eyebrow c">A conversation first</div>
+    <h2 data-i18n="fin_h2" class="h2">If a big decision is on your desk, let&rsquo;s talk.</h2>
+    <p data-i18n="fin_lead" class="lead">Thirty minutes by video. You tell me what you&rsquo;re weighing, and I tell you plainly whether I can help.</p>
     <div class="btns">
-      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Book a 30-minute call</a>
+      <a data-i18n="btn_call" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Book a 30-minute call</a>
     </div>
   </div>
 </section>
@@ -458,38 +478,40 @@
     <div class="fgrid">
       <div>
         <div class="fbrand">Joseph <span>Soares</span> &amp; Co.</div>
-        <p class="fnote">Strategic advice for owners and founders, from Ottawa.</p>
+        <p data-i18n="fnote" class="fnote">Strategic advice for owners and founders, from Ottawa.</p>
       </div>
       <div>
-        <h4>Explore</h4>
-        <a href="/book.html">Book</a>
-        <a href="/subscribe.html">Subscribe</a>
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener">Book a call</a>
-        <a href="/newsroom.html">Newsroom</a>
+        <h4 data-i18n="ft_expl">Explore</h4>
+        <a data-i18n="ft_book" data-i18n="nav_book" href="/book.html">Book</a>
+        <a data-i18n="ft_sub" href="/subscribe.html">Subscribe</a>
+        <a data-i18n="ft_call" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener">Book a call</a>
+        <a data-i18n="ft_news" href="/newsroom.html">Newsroom</a>
         <a href="mailto:info@josephsoares.com">info@josephsoares.com</a>
         <a href="https://www.linkedin.com/in/soaresjoseph/">LinkedIn</a>
         <a href="https://x.com/JosephSoares">X</a>
         <a href="https://www.instagram.com/soaresjoseph/">Instagram</a>
       </div>
       <div>
-        <h4>Related companies</h4>
+        <h4 data-i18n="ft_rel">Related companies</h4>
         <a href="https://ibprom.com/">IBPROM Corp.</a>
         <a href="https://campuscorridor.ca/">Capital Corridor Campus</a>
         <a href="https://proofofstanding.com/">Proof of Standing</a>
         <h4 style="margin-top:26px">Corridor Intelligence</h4>
-        <a href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1">YouTube (English)</a>
-        <a href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1">YouTube (French)</a>
+        <a data-i18n="ft_yten" href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1">YouTube (English)</a>
+        <a data-i18n="ft_ytfr" href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1">YouTube (French)</a>
       </div>
     </div>
   </div>
+  <div class="langsel"><label for="langsel" aria-hidden="true">&#127760;</label><select id="langsel" aria-label="Language"><option value="en">English</option><option value="fr">Fran&ccedil;ais</option><option value="pt">Portugu&ecirc;s</option><option value="es">Espa&ntilde;ol</option><option value="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</option><option value="zh">&#20013;&#25991;</option></select></div>
   <div class="fbase">
     <span>&copy; 2026 Joseph Soares &amp; Co.</span>
-    <a href="/privacy.html">Privacy</a>
-    <a href="/terms.html">Terms</a>
-    <a href="/cookies.html">Cookies</a>
+    <a data-i18n="ft_priv" href="/privacy.html">Privacy</a>
+    <a data-i18n="ft_terms" href="/terms.html">Terms</a>
+    <a data-i18n="ft_cook" href="/cookies.html">Cookies</a>
   </div>
 <div class="pos-credit" style="clear:both;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;width:100%;box-sizing:border-box;margin:0;padding:28px 16px 0;text-align:center"><a href="https://proofofstanding.com" target="_blank" rel="noopener" aria-label="Designed by Proof of Standing" style="display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0;padding:6px 0;color:inherit;text-decoration:none;border:0;background:none;opacity:.88;line-height:1"><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:inherit;font-weight:500"><span>Designed by</span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" aria-hidden="true" focusable="false" style="display:block;height:28px;width:auto;max-width:100%;flex:none"><rect x="4" y="8" width="104" height="104" rx="14" fill="#E0112B"/><rect x="33" y="30" width="46" height="8" rx="2" fill="#FFFFFF"/><rect x="44" y="38" width="24" height="46" fill="#FFFFFF"/><rect x="27" y="84" width="58" height="10" rx="2" fill="#FFFFFF"/><rect x="50" y="44" width="4" height="34" fill="#E0112B"/><rect x="58" y="44" width="4" height="34" fill="#E0112B"/><text x="132" y="50" font-family="Poppins, Inter, Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="7" fill="currentColor">PROOF OF</text><text x="129" y="100" font-family="Poppins, Inter, Arial, sans-serif" font-weight="800" font-size="50" letter-spacing="1" fill="currentColor">STANDING</text></svg></a></div>
 </footer>
+<script src="/i18n-home.js?v=20261219a"></script>
 
 <script defer src="/latest-episode.js?v=20260918"></script>
 <script>

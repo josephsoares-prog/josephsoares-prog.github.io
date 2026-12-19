@@ -168,7 +168,7 @@
   }
 
   function toggleHTML() {
-    if (document.querySelector('meta[name="no-lang-toggle"]')) return ""; /* page opts out (e.g. auto-language pages) */
+    return ""; /* 2026-12-19: no language button; the site follows the visitor's browser language (see autoLang below) */
     var target = IS_FR ? altPath("en") : (altPath("fr-CA") || altPath("fr"));
     if (!target) return "";
     var label = IS_FR ? "EN" : "FR";
@@ -392,7 +392,7 @@
 
   function run() {
     var navlinks = document.querySelector(".navlinks");
-    if (navlinks && !KEEP_OWN_CHROME) { navCSS(); navlinks.innerHTML = (IS_FR ? NAV_HTML_FR : NAV_HTML) + toggleHTML(); }
+    if (navlinks && !KEEP_OWN_CHROME && !document.querySelector("nav[data-own-nav]")) { navCSS(); navlinks.innerHTML = (IS_FR ? NAV_HTML_FR : NAV_HTML) + toggleHTML(); }
 
     mountMobileToggle();
     wrapWideTables();
@@ -403,6 +403,23 @@
 
     bookBuy();
   }
+
+  /* Auto language (2026-12-19). Sends visitors to the English or French twin of a page
+     to match their browser language, or the language they picked on the homepage
+     (localStorage js_lang). The homepage translates itself (i18n-home.js). */
+  (function autoLang(){
+    try{
+      if(/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent||""))return;
+      var p=location.pathname;
+      if(p==="/accueil.html"){location.replace("/?lang=fr");return;}
+      if(p==="/"||p==="/index.html")return;
+      var pref=null; try{pref=localStorage.getItem("js_lang");}catch(e){}
+      if(!pref){var L=(navigator.languages&&navigator.languages[0])||navigator.language||"en";pref=String(L).toLowerCase().slice(0,2);}
+      var want=pref==="fr"?"fr":"en";
+      if(want==="fr"&&!IS_FR){var t=altPath("fr-CA")||altPath("fr");if(t&&t!==p&&t.indexOf(p)===-1)location.replace(t);}
+      else if(want==="en"&&IS_FR){var u=altPath("en");if(u&&u!==p)location.replace(u);}
+    }catch(e){}
+  })();
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
   else run();
