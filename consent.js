@@ -112,7 +112,7 @@
     '<div class="wrap">' +
     '<div class="disc">' +
     '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span>' +
-    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Related sites: <a href="https://ibprom.com/">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Capital Corridor Campus</a> &middot; <a href="https://proofofstanding.com/">Proof of Standing</a></span></div>' +
+    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Related companies: <a href="https://ibprom.com/">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Capital Corridor Campus</a> &middot; <a href="https://proofofstanding.com/">Proof of Standing</a></span></div>' +
     '<div class="soc ci-soc">' +
     '<div class="ci-socrow">' +
     '<a href="https://www.youtube.com/@corridorintelligence?sub_confirmation=1" title="Corridor Intelligence &mdash; English channel">YouTube (EN)</a>' +
@@ -133,7 +133,7 @@
     '<div class="wrap">' +
     '<div class="disc">' +
     '<span style="display:block;margin-top:10px;font-style:normal;font-size:14px;letter-spacing:.02em;opacity:.8">&copy; 2026 Joseph Soares &amp; Co.</span>' +
-    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Sites associ&eacute;s : <a href="https://ibprom.com/index-fr.html">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Campus du Corridor de la Capitale</a> &middot; <a href="https://proofofstanding.com/proof-of-standing-fr.html">Proof of Standing</a></span></div>' +
+    '<span class="related" style="display:block;margin-top:8px;font-size:13px;opacity:.75">Entreprises associ&eacute;es : <a href="https://ibprom.com/index-fr.html">IBPROM Corp.</a> &middot; <a href="https://campuscorridor.ca/">Campus du Corridor de la Capitale</a> &middot; <a href="https://proofofstanding.com/proof-of-standing-fr.html">Proof of Standing</a></span></div>' +
     '<div class="soc ci-soc">' +
     '<div class="ci-socrow">' +
     '<a href="https://www.youtube.com/@LeCorridorIntelligence?sub_confirmation=1" title="Le Corridor Intelligence &mdash; cha&icirc;ne fran&ccedil;aise">YouTube (fran&ccedil;ais)</a>' +
@@ -149,6 +149,10 @@
     '<a href="/cookies.html">T&eacute;moins</a>' +
     '</div>' +
     '</div></div>';
+
+  /* Proof of Standing credit, bottom centre of every page (standing order 2026-12-18).
+     Re-added after the footer swap, which used to wipe it. */
+  var POS_HTML = '<div class="pos-credit" style="clear:both;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;width:100%;box-sizing:border-box;margin:0;padding:28px 16px 32px;margin-top:36px;border-top:1px solid rgba(212,175,55,.28);text-align:center"><a href="https://proofofstanding.com" target="_blank" rel="noopener" aria-label="Designed by Proof of Standing" style="display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0;padding:6px 0;color:inherit;text-decoration:none;border:0;background:none;opacity:.88;line-height:1"><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:inherit;font-weight:500"><span>Designed by</span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" aria-hidden="true" focusable="false" style="display:block;height:28px;width:auto;max-width:100%;flex:none"><rect x="4" y="8" width="104" height="104" rx="14" fill="#E0112B"/><rect x="33" y="30" width="46" height="8" rx="2" fill="#FFFFFF"/><rect x="44" y="38" width="24" height="46" fill="#FFFFFF"/><rect x="27" y="84" width="58" height="10" rx="2" fill="#FFFFFF"/><rect x="50" y="44" width="4" height="34" fill="#E0112B"/><rect x="58" y="44" width="4" height="34" fill="#E0112B"/><text x="132" y="50" font-family="Poppins, Inter, Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="7" fill="currentColor">PROOF OF</text><text x="129" y="100" font-family="Poppins, Inter, Arial, sans-serif" font-weight="800" font-size="50" letter-spacing="1" fill="currentColor">STANDING</text></svg></a></div>';
 
   /* Language toggle. Derived from the hreflang alternates already in <head>,
      so any page that declares a twin gets the toggle with no per-page edit.
@@ -395,7 +399,7 @@
 
     var footers = document.querySelectorAll("footer");
     var footer = footers.length ? footers[footers.length - 1] : null;
-    if (footer && !KEEP_OWN_CHROME) { navCSS(); footer.innerHTML = IS_FR ? FOOTER_HTML_FR : FOOTER_HTML; }
+    if (footer && !KEEP_OWN_CHROME && !footer.hasAttribute("data-own-footer")) { navCSS(); footer.innerHTML = (IS_FR ? FOOTER_HTML_FR : FOOTER_HTML) + POS_HTML; }
 
     bookBuy();
   }
