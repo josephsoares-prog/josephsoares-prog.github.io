@@ -145,19 +145,8 @@
       .sform button{border:0;cursor:pointer}
       @media(max-width:880px){.sform{grid-template-columns:1fr}}
       </style>
-      <form class="sform" id="signupform" action="https://brief.josephsoares.com/chapter-one" method="get" novalidate>
-        <label for="su-name">First name</label>
-        <input id="su-name" name="first_name" type="text" autocomplete="given-name" placeholder="First name">
-        <label for="su-email">Email</label>
-        <input id="su-email" name="email" type="email" autocomplete="email" placeholder="Your email" required>
-        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="utm_source" value="josephsoares.com"><input type="hidden" name="utm_medium" value="site"><input type="hidden" name="utm_campaign" value="subscribe-page">
-        <button class="btn btn-gold" type="submit">Send me Chapter One</button>
-      </form>
-      <p class="note" id="su-msg">Start with Chapter One of Leadership Under Fire, free. Your details carry over: tick the consent box on the next screen and it is on its way. No spam. Leave any time.</p>
-      <script>
-      (function(){var f=document.getElementById('signupform');f.addEventListener('submit',function(e){var em=f.querySelector('[name=email]'),m=document.getElementById('su-msg');if(f.querySelector('[name=company_website]').value){e.preventDefault();return;}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((em.value||'').trim())){e.preventDefault();em.focus();m.textContent='Please enter a valid email address.';return;}f.querySelector('[name=company_website]').disabled=true;try{window.gtag&&gtag('event','subscribe_submit',{page:location.pathname,form:'subscribe-page'});}catch(x){}});})();
-      </script>
+      <div class="btns" style="margin-top:26px"><a href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=subscribe-page" class="btn btn-gold" data-portal="signup">Send me Chapter One</a></div>
+      <p class="note">One short form, then Chapter One is in your inbox. No spam. Leave any time.</p>
     </div>
 
     <div class="pillars">

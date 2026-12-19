@@ -341,16 +341,8 @@
         <li>My Corridor Intelligence notes on the forces moving markets and governments.</li>
         <li>No spam. Leave any time with one click.</li>
       </ul>
-      <form class="form" id="signupform" action="https://brief.josephsoares.com/chapter-one" method="get" novalidate>
-        <label for="su-name">First name</label>
-        <input id="su-name" name="first_name" type="text" autocomplete="given-name" placeholder="First name">
-        <label for="su-email">Email</label>
-        <input id="su-email" name="email" type="email" autocomplete="email" placeholder="Your email" required>
-        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="utm_source" value="josephsoares.com"><input type="hidden" name="utm_medium" value="site"><input type="hidden" name="utm_campaign" value="home-chapter-one">
-        <button class="btn btn-gold" type="submit">Send me Chapter One</button>
-      </form>
-      <p class="note" id="su-msg">Your details carry over. Tick the consent box on the next screen and Chapter One is on its way.</p>
+      <div class="btns" style="margin-top:26px"><a href="https://brief.josephsoares.com/chapter-one?utm_source=josephsoares.com&amp;utm_medium=site&amp;utm_campaign=home-chapter-one" class="btn btn-gold" data-portal="signup">Send me Chapter One</a></div>
+      <p class="note">One short form, then Chapter One is in your inbox. No spam. Leave any time.</p>
     </div>
   </div>
 </section>
@@ -501,22 +493,13 @@
 <script defer src="/latest-episode.js?v=20260918"></script>
 <script>
 (function(){
-  var f=document.getElementById('signupform');if(!f)return;
-  f.addEventListener('submit',function(e){
-    var em=f.querySelector('[name=email]'),msg=document.getElementById('su-msg');
-    if(f.querySelector('[name=company_website]').value){e.preventDefault();return;}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((em.value||'').trim())){e.preventDefault();em.focus();msg.textContent='Please enter a valid email address.';return;}
-    f.querySelector('[name=company_website]').disabled=true;
-    try{window.gtag&&gtag('event','subscribe_submit',{page:location.pathname,form:'home-chapter-one'});}catch(x){}
-  });
-})();
-(function(){
   function ev(n,p){try{window.gtag&&gtag('event',n,p||{});}catch(e){}}
   document.addEventListener('click',function(e){
     var a=e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
     if(h.indexOf('calendar.google.com/calendar/appointments')>-1){ev('booking_click',{page:location.pathname});return;}
     if(h==='#chapter-one'){ev('signup_scroll_click',{page:location.pathname});return;}
+    if(a.hasAttribute('data-portal')){ev('subscribe_click',{link_url:h,page:location.pathname});return;}
     if(h.indexOf('/book.html')>-1){ev('book_page_click',{page:location.pathname});return;}
     if(h.indexOf('/spark.html')>-1){ev('spark_click',{page:location.pathname});return;}
     if(h.indexOf('youtube.com')>-1){ev('outbound_youtube',{page:location.pathname});return;}
