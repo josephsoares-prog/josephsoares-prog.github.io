@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-20",
+        "url": "/brief/2026-12-20.html",
+        "headlineEn": "Wall Street Closes Out Best Week in Months as Cybersecurity and AI Stocks Lead a Third Straight Rally",
+        "headlineFr": "Wall Street clôt sa meilleure semaine depuis des mois, cybersécurité et IA en tête d’un troisième rallye consécutif",
+        "count": 12
+    },
+    {
         "date": "2026-12-18",
         "url": "/brief/2026-12-18.html",
         "headlineEn": "AI Rally Stalls as Micron’s Guidance Cools Sentiment, Record Options Expiry Looms",
@@ -40,12 +47,5 @@
         "headlineEn": "Zaporizhzhia Bus Strike Kills 27 as Trump Unveils Holiday Ceasefires and 3,404-Prisoner Swap",
         "headlineFr": "La frappe sur des autobus à Zaporijjia fait 27 morts, Trump dévoile des cessez-le-feu des fêtes et un échange de 3 404 prisonniers",
         "count": 11
-    },
-    {
-        "date": "2026-12-12",
-        "url": "/brief/2026-12-12.html",
-        "headlineEn": "Supreme Court Strikes Down Trump’s IEEPA Tariffs in 6-3 Ruling, Nearly Every Levy Exposed",
-        "headlineFr": "La Cour suprême invalide les tarifs IEEPA de Trump par 6 voix contre 3, presque tous les droits de douane exposés",
-        "count": 14
     }
 ]
