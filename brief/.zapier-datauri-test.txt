@@ -1,1 +1,1 @@
-data:text/plain;base64,aGVsbG8gd29ybGQ=
+(unused test artifact — safe to delete manually)
