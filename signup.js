@@ -29,11 +29,12 @@
       ".su-inline .su-box{box-shadow:none;margin:0 auto}";
     document.head.appendChild(s);
   }
-  function build(lang, form, inline) {
-    var t = T[lang] || T.en;
+  function build(lang, form, inline, src) {
+    var t = Object.assign({}, T[lang] || T.en);
+    if (src && src.getAttribute) { if (src.getAttribute("data-title")) t.h = src.getAttribute("data-title"); if (src.getAttribute("data-text") !== null) t.p = src.getAttribute("data-text"); }
     var box = document.createElement("div"); box.className = "su-box"; box.setAttribute("role", "dialog");
     box.innerHTML = (inline ? "" : '<button type="button" class="su-x" aria-label="' + t.x + '">&times;</button>') +
-      "<h3>" + t.h + "</h3><p>" + t.p + "</p>" +
+      "<h3>" + t.h + "</h3>" + (t.p ? "<p>" + t.p + "</p>" : "") +
       '<form class="su-f" novalidate><input name="name" type="text" autocomplete="name" placeholder="' + t.n + '" aria-label="' + t.n + '">' +
       '<input name="email" type="email" required autocomplete="email" placeholder="' + t.e + '" aria-label="' + t.e + '">' +
       '<input class="su-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">' +
@@ -59,10 +60,10 @@
     });
     return box;
   }
-  function open(lang, form) {
+  function open(lang, form, src) {
     css();
     var ov = document.createElement("div"); ov.className = "su-ov";
-    var box = build(lang, form, false); ov.appendChild(box);
+    var box = build(lang, form, false, src); ov.appendChild(box);
     function close() { ov.remove(); document.removeEventListener("keydown", esc); }
     function esc(e) { if (e.key === "Escape") close(); }
     ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
@@ -76,14 +77,14 @@
     var a = e.target.closest && e.target.closest('a[data-portal="signup"], a[data-signup], a[href*="subscribe.html#signup"], a[href*="abonnement.html#inscription"]');
     if (!a) return;
     e.preventDefault();
-    open(a.getAttribute("data-lang") || langFor(a), a.getAttribute("data-signup") || "chapter-one");
+    open(a.getAttribute("data-lang") || langFor(a), a.getAttribute("data-signup") || "chapter-one", a);
   });
   function inlineForms() {
     var els = document.querySelectorAll("[data-signup-inline]");
     if (!els.length) return; css();
     for (var i = 0; i < els.length; i++) {
       var el = els[i]; el.classList.add("su-inline"); el.innerHTML = "";
-      el.appendChild(build(el.getAttribute("data-lang") || langFor(el), el.getAttribute("data-signup-inline") || "newsletter", true));
+      el.appendChild(build(el.getAttribute("data-lang") || langFor(el), el.getAttribute("data-signup-inline") || "newsletter", true, el));
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", inlineForms); else inlineForms();
