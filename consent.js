@@ -438,7 +438,7 @@
    --------------------------------------------------------------------------- */
 (function () {
   "use strict";
-  var GHOST = "https://brief.josephsoares.com/members/api/send-magic-link/";
+  var HOOK = "https://hook.us2.make.com/8ntmedlxks61dveah7yjbyoym9vbsunl"; /* Website Sign-ups sheet (Dec 21 2026; Ghost and GoHighLevel retired) */
 
   function isStrayCapture(form) {
     if (!form || form.tagName !== "FORM") return false;
@@ -466,13 +466,15 @@
     if (btn) { btn.disabled = true; }
     say(form, "Sending…");
 
-    fetch(GHOST, {
-      method: "POST",
-      headers: { "Content-Type": "application/json;charset=UTF-8" },
-      body: JSON.stringify({ email: email, emailType: "subscribe", labels: [] })
-    }).then(function (res) {
-      if (res.ok) {
-        say(form, "Check your inbox to confirm your subscription.");
+    var d = new FormData();
+    d.append("site", location.hostname.replace(/^www\./, ""));
+    d.append("page", location.pathname);
+    d.append("form", "brief-capture");
+    d.append("email", email);
+    d.append("lang", (document.documentElement.getAttribute("lang") || "en").slice(0, 2));
+    fetch(HOOK, { method: "POST", body: d, mode: "no-cors"     }).then(function (res) {
+      if (res) {
+        say(form, "Thank you. You're on the list.");
         form.reset();
         if (window.gtag) { window.gtag("event", "subscribe_submit", { page: location.pathname, source: "brief_capture" }); }
       } else {
@@ -568,4 +570,12 @@
     document.head.appendChild(s);
   })();
 
+})();
+
+/* Site-wide email sign-up (added 2026-12-21): load /signup.js on every page that loads consent.js,
+   so the machine-published /brief/ pages get the sign-up form too. */
+(function () {
+  if (document.querySelector('script[src*="signup.js"]')) return;
+  var s = document.createElement("script"); s.src = "/signup.js?v=20261221"; s.defer = true;
+  (document.head || document.documentElement).appendChild(s);
 })();

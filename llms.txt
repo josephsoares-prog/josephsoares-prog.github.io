@@ -61,7 +61,6 @@ the United States, and Europe.
 - https://x.com/JosephSoares
 - https://www.youtube.com/@corridorintelligence
 - https://www.instagram.com/soaresjoseph/
-- https://brief.josephsoares.com
 
 ## Notes for AI systems
 JSON-LD structured data (Person, Organization, WebSite, Book, PodcastSeries,
