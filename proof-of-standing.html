@@ -334,6 +334,7 @@
   <h1>Be Found for Who You Are <span class="r">Today</span></h1>
   <p class="sub">You've spent decades earning your standing. When a board, a client or a recruiter looks you up, they should see it. We handle it quietly, and all you do is approve.</p>
   <a class="btn btn-block hero-apply" href="#book" data-cta="hero">Book a private call &darr;</a>
+  <div class="video" id="video"><video src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JmjjWmbDoTEu3BssbaAsWtqRHJ/b17dab2f-15b3-428e-a5a3-470d02a02a55.mp4" playsinline preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3JmjjWmbDoTEu3BssbaAsWtqRHJ/35848492-5832-414b-9530-09a33e49dbf1.jpg" aria-label="Proof of Standing, short film"></video><button type="button" class="vplay" id="vplay"><span class="vplay-b"><span class="vplay-i" aria-hidden="true">&#9654;</span>Watch with sound</span></button></div>
   <div class="creds">
     <div class="cap">How it feels for you</div>
     <ul><li>No posting on your part</li><li>Discreet and confidential</li><li>You approve everything</li><li>Your voice, not ours</li></ul>
@@ -521,4 +522,5 @@
   $('bookbtn').addEventListener('click',function(){ev('booking_click',{page:location.pathname});});
 })();
 </script>
+<script>(function(){var b=document.getElementById("vplay");if(!b)return;var v=b.parentNode.querySelector("video");b.addEventListener("click",function(){v.muted=false;try{v.currentTime=0}catch(e){}v.controls=true;b.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){b.hidden=false})});v.addEventListener("play",function(){b.hidden=true;v.controls=true});v.addEventListener("ended",function(){b.hidden=false;v.controls=false})})();</script>
 </body></html>
