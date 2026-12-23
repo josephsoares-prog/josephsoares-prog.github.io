@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Nader Dormani</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Dr. Nader Dormani: builder, entrepreneur and a lifelong voice for a free Iran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&family=Poppins:wght@600;800&family=Vazirmatn:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--navy:#0E2240;--deep:#091830;--paper:#FFFFFF;--cream:#FBF1E3;--ink:#1B2536;--soft:#5A6474;--rule:#E3E5EA;--gold:#C6A15B;--goldink:#86662A;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Figtree,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance}
+h2{font-size:clamp(34px,8.5vw,52px);line-height:1.08}
+.in{max-width:1120px;margin-inline:auto;padding-inline:24px}
+section{padding-block:clamp(64px,11vw,120px);scroll-margin-top:0}
+
+header{background:var(--navy);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.name{font:500 21px/1.2 var(--serif);text-decoration:none;white-space:nowrap}
+.langs{display:flex;gap:16px;font-size:14px}
+.langs a{text-decoration:none;color:#C3CBD9;padding-block:12px}
+.langs a[aria-current]{color:#fff;box-shadow:inset 0 -1px 0 var(--gold)}
+.langs a.fa,.fatext{font-family:Vazirmatn,Tahoma,sans-serif}
+
+.hero{background:var(--cream)}
+.hero .shot{width:100%;height:auto;aspect-ratio:1/1.06;object-fit:cover;object-position:50% 12%}
+.hero .words{background:var(--navy);color:#fff;padding:40px 24px 52px}
+.hero h1{font-size:clamp(40px,11.2vw,72px);line-height:1.04}
+.hero .lead{margin-top:18px;color:#D5DBE6;font-size:18px;max-width:34em}
+
+.two{display:grid;gap:28px}
+.story p{font-size:18px;max-width:38em}
+.dates{margin-top:44px;border-top:1px solid var(--rule)}
+.dates li{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)}
+.dates b{font:500 32px/1 var(--serif);color:var(--goldink)}
+
+.work{background:#F5F6F8}
+.work ul{margin-top:32px;border-top:1px solid #D9DCE3}
+.work li{padding:26px 0;border-bottom:1px solid #D9DCE3}
+.work h3{font-size:30px;line-height:1.15}
+.work p{margin-top:8px;color:var(--soft);max-width:36em}
+
+.iran{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+.iran svg{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+.iran .in{position:relative}
+.iran blockquote{margin:28px 0 0;font:500 clamp(27px,6.6vw,42px)/1.25 var(--serif);max-width:22em;text-wrap:pretty}
+.iran p{margin-top:26px;color:#C9D1DF;max-width:36em}
+
+.book{background:var(--cream)}
+.book .in{display:grid;gap:36px;justify-items:center}
+.book img{width:min(270px,74vw);height:auto;box-shadow:0 24px 48px -16px rgba(9,24,48,.5),0 2px 6px rgba(9,24,48,.25)}
+.book .soon{color:var(--goldink);font-weight:600}
+.book h2{margin-top:10px}
+.book .sub{margin-top:10px;font:500 23px/1.35 var(--serif)}
+.book .txt{margin-top:18px;max-width:34em}
+
+.media h3{font-size:26px;margin-top:44px}
+.media h2+p{margin-top:14px;color:var(--soft)}
+.list{margin-top:14px;border-top:1px solid var(--rule)}
+.list a{display:block;padding:20px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.list span{display:block;font-size:14px;color:var(--soft)}
+.list strong{display:block;margin-top:4px;font:500 23px/1.25 var(--serif)}
+.list a:hover strong{color:var(--goldink)}
+
+.contact{background:var(--navy);color:#fff}
+.contact p{margin-top:16px;color:#D5DBE6;max-width:34em}
+.contact .site{margin-top:26px;font:500 clamp(25px,7vw,38px)/1.2 var(--serif);color:#fff;direction:ltr;unicode-bidi:isolate}
+footer{background:var(--deep);color:#AEB8C9;font-size:14px;text-align:center;padding:36px 24px calc(40px + env(safe-area-inset-bottom,0px))}
+footer .langs{justify-content:center;margin-bottom:18px}
+.pos{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-top:26px;text-decoration:none;color:#AEB8C9}
+.pos svg{display:block;width:190px;height:auto;color:#fff;direction:ltr}
+.note{margin-top:18px;font-size:13px}
+
+[dir=rtl] body{font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.95}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .name,[dir=rtl] blockquote,[dir=rtl] .dates b,[dir=rtl] .list strong{font-family:Vazirmatn,Tahoma,sans-serif;font-weight:600;line-height:1.5}
+[dir=rtl] h1{font-size:clamp(32px,8.6vw,54px)}
+[dir=rtl] h2{font-size:clamp(28px,7vw,42px)}
+[dir=rtl] .name{font-size:18px}[dir=rtl] .work h3{font-size:24px}[dir=rtl] .media h3{font-size:21px}[dir=rtl] .list strong{font-size:18px}[dir=rtl] .dates b{font-size:25px}
+[dir=rtl] .book .sub{font-family:Vazirmatn,Tahoma,sans-serif;font-size:19px;line-height:1.8}
+[dir=rtl] .iran blockquote{font-size:clamp(22px,5.4vw,33px);line-height:1.75}
+
+@media(min-width:760px){
+ .hero{display:grid;grid-template-columns:1fr 1fr;background:var(--navy)}
+ .hero .shot{height:100%;min-height:600px;aspect-ratio:auto;object-position:50% 20%}
+ .hero .words{order:-1;display:flex;flex-direction:column;justify-content:center;padding:64px 48px;padding-inline-start:max(24px,calc((100vw - 1120px)/2 + 24px))}
+ .hero h1{font-size:clamp(46px,5.6vw,72px)}
+ .two{grid-template-columns:1fr 1.7fr;gap:56px}
+ .dates{margin-top:0;grid-column:2}
+ .book .in{grid-template-columns:minmax(260px,360px) 1fr;gap:72px;align-items:center;justify-items:start}
+ .book img{width:100%}
+ .work ul{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;border:0}
+ .work li{border:0;border-top:1px solid var(--gold);padding:24px 0 0}
+ .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="top"><div class="in">
+  <a class="name" href="#top" data-i="name">Dr. Nader Dormani</a>
+  <div class="langs">
+    <a href="#en" data-l="en" lang="en">English</a>
+    <a href="#fr" data-l="fr" lang="fr">Français</a>
+    <a href="#fa" data-l="fa" lang="fa" class="fa">فارسی</a>
+  </div>
+</div></header>
+
+<main>
+<div class="hero">
+  <img class="shot" src="dormani-c645-portrait.jpg" width="972" height="1216" alt="Dr. Nader Dormani">
+  <div class="words"><h1 data-i="h1"></h1><p class="lead" data-i="lead"></p></div>
+</div>
+
+<section class="story" id="story"><div class="in two">
+  <h2 data-i="story_h"></h2>
+  <p data-i="story_p"></p>
+  <ol class="dates" id="dates"></ol>
+</div></section>
+
+<section class="work" id="work"><div class="in">
+  <h2 data-i="work_h"></h2>
+  <ul id="works"></ul>
+</div></section>
+
+<section class="iran" id="iran">
+  <svg aria-hidden="true"><defs><pattern id="star" width="120" height="120" patternUnits="userSpaceOnUse"><g fill="none" stroke="#C6A15B" stroke-width="1"><rect x="35" y="35" width="50" height="50"/><rect x="35" y="35" width="50" height="50" transform="rotate(45 60 60)"/><path d="M60 0V24.6M60 95.4V120M0 60H24.6M95.4 60H120M0 0L35 35M120 0L85 35M0 120L35 85M120 120L85 85"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
+  <div class="in"><h2 data-i="iran_h"></h2><blockquote data-i="iran_q"></blockquote><p data-i="iran_p"></p></div>
+</section>
+
+<section class="book" id="book"><div class="in">
+  <img src="dormani-c645-book.jpg" width="900" height="1342" alt="Until Iran Is Free: My Life and Mission, by Dr. Nader Dormani">
+  <div><p class="soon" data-i="book_soon"></p><h2 data-i="book_h"></h2><p class="sub" data-i="book_s"></p><p class="txt" data-i="book_p"></p></div>
+</div></section>
+
+<section class="media" id="media"><div class="in">
+  <h2 data-i="media_h"></h2><p data-i="media_p"></p>
+  <div class="cols">
+    <div><h3 data-i="int_h"></h3><div class="list" id="ints"></div></div>
+    <div><h3 data-i="press_h"></h3><div class="list" id="press"></div></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="in">
+  <h2 data-i="contact_h"></h2><p data-i="contact_p"></p>
+  <p class="site">naderdormani.com</p>
+</div></section>
+</main>
+
+<footer>
+  <div class="langs">
+    <a href="#en" data-l="en" lang="en">English</a>
+    <a href="#fr" data-l="fr" lang="fr">Français</a>
+    <a href="#fa" data-l="fa" lang="fa" class="fa">فارسی</a>
+  </div>
+  <div>© 2026 <span data-i="name"></span></div>
+  <a class="pos" href="https://proofofstanding.com"><span data-i="by"></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="Proof of Standing"><rect x="4" y="8" width="104" height="104" rx="14" fill="#E0112B"/><rect x="33" y="30" width="46" height="8" rx="2" fill="#FFFFFF"/><rect x="44" y="38" width="24" height="46" fill="#FFFFFF"/><rect x="27" y="84" width="58" height="10" rx="2" fill="#FFFFFF"/><rect x="50" y="44" width="4" height="34" fill="#E0112B"/><rect x="58" y="44" width="4" height="34" fill="#E0112B"/><text x="132" y="50" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="7" fill="currentColor">PROOF OF</text><text x="129" y="100" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="50" letter-spacing="1" textLength="302" fill="currentColor">STANDING</text></svg></a>
+  <p class="note" data-i="note"></p>
+</footer>
+
+<script>
+{
+const FM="https://www.fm1047.ca/audio/",LD="https://www.ledroit.com/";
+const intU=[FM+"760406/transition-en-iran-nader-dormani-croit-au-prince-reza-pahlavi",FM+"671426/un-proprietaire-de-plusieurs-concessionnaires-reagit",FM+"649595/dormani-poursuit-quebec-pour-25-millions",FM+"606631/nader-dormani-est-promoteur-immobilier"];
+const press=[["De médecin à businessman",LD+"2019/02/27/de-medecin-a-businessman-778e28682d33f4c4df0da196a68ae948/"],["Nader Dormani honoré par la Chambre de commerce",LD+"2016/11/27/nader-dormani-honore-par-la-chambre-de-commerce-a6d9219c4a4fb3f48c61b07d4c709e01/"],["Il y a de la place pour deux centres-ville, estime Nader Dormani",LD+"2016/09/29/il-y-a-de-la-place-pour-deux-centres-ville-estime-nader-dormani-66e3bcba3dbb5d7220b0190b12aaf789/"],["Chez Henri reprend vie",LD+"2016/05/13/chez-henri-reprend-vie-23d1bc15553a14e7b0d6c08ac9f19f77/"]];
+const T={
+en:{name:"Dr. Nader Dormani",h1:"Builder. Entrepreneur. A lifelong voice for a free Iran.",
+lead:"Dr. Dormani leads a group of businesses in Gatineau and Ottawa, and has given a lifetime to the freedom of Iran.",
+story_h:"From Tehran to Gatineau",
+story_p:"Born in Iran, Dr. Dormani studied medicine at the University of Tehran. He came to Canada in 1979, after the revolution, and completed a doctorate in engineering. In Gatineau he built a group of car dealerships, brought the historic Chez Henri building back to life, and set out to build La Cité Gatineau, a residential community on boulevard du Carrefour that begins with a 19-storey tower.",
+dates:[["1979","Arrives in Canada after the revolution"],["2004","Acquires the Chez Henri building in Hull"],["2016","Chez Henri comes back to life, and the Gatineau Chamber of Commerce honours him"],["2026","Speaks on 104.7 FM about Iran’s transition to democracy"]],
+work_h:"What he has built",
+works:[["La Cité Gatineau","A residential community on boulevard du Carrefour, beginning with a 19-storey tower."],["Chez Henri","A Hull landmark on Promenade du Portage, restored and returned to the city."],["Automotive","Nissan, Infiniti and Mitsubishi dealerships in the Gatineau region."]],
+iran_h:"A free Iran",iran_q:"The freedom of Iran is a lifetime commitment, not a cause of the moment.",
+iran_p:"In March 2026 he spoke on 104.7 FM of his hope for a peaceful, democratic transition led by Prince Reza Pahlavi, with Nelson Mandela’s South Africa as the example.",
+book_soon:"Coming soon on Amazon",book_h:"Until Iran Is Free",book_s:"My Life and Mission, by Dr. Nader Dormani",book_p:"The full story: the Iran he knew, the country where he started again, and the cause he has carried ever since.",
+media_h:"In his own words",media_p:"Interviews and articles, in French.",int_h:"Radio interviews",press_h:"In the press",station:"104.7 FM Outaouais",
+intD:["March 3, 2026","January 14, 2025","September 24, 2024","February 13, 2024"],
+intT:["Iran’s transition, and why he believes in Prince Reza Pahlavi","What the end of government subsidies means for car dealers","La Cité Gatineau and the cost of delay","Why housing projects take years to build"],
+prD:["February 27, 2019","November 27, 2016","September 29, 2016","May 13, 2016"],
+contact_h:"Get in touch",contact_p:"For speaking, media and partnership enquiries.",by:"Designed by",note:"Sample prepared for Dr. Dormani’s review."},
+fr:{name:"Dr Nader Dormani",h1:"Bâtisseur. Entrepreneur. Une voix de toujours pour un Iran libre.",
+lead:"Le Dr Dormani dirige un groupe d’entreprises à Gatineau et à Ottawa, et consacre sa vie à la liberté de l’Iran.",
+story_h:"De Téhéran à Gatineau",
+story_p:"Né en Iran, le Dr Dormani a étudié la médecine à l’Université de Téhéran. Il est arrivé au Canada en 1979, après la révolution, et y a obtenu un doctorat en génie. À Gatineau, il a bâti un groupe de concessions automobiles, redonné vie à l’édifice historique Chez Henri et entrepris la construction de La Cité Gatineau, un milieu de vie résidentiel sur le boulevard du Carrefour qui commence par une tour de 19 étages.",
+dates:[["1979","Arrivée au Canada après la révolution"],["2004","Acquisition de l’édifice Chez Henri, à Hull"],["2016","Chez Henri reprend vie, et la Chambre de commerce de Gatineau lui rend hommage"],["2026","Il parle au 104,7 FM de la transition de l’Iran vers la démocratie"]],
+work_h:"Ce qu’il a bâti",
+works:[["La Cité Gatineau","Un milieu de vie résidentiel sur le boulevard du Carrefour, qui commence par une tour de 19 étages."],["Chez Henri","Un lieu emblématique de Hull, sur la promenade du Portage, restauré et rendu à la ville."],["Automobile","Des concessions Nissan, Infiniti et Mitsubishi dans la région de Gatineau."]],
+iran_h:"Un Iran libre",iran_q:"La liberté de l’Iran est l’engagement de toute une vie, et non une cause passagère.",
+iran_p:"En mars 2026, au 104,7 FM, il a dit son espoir d’une transition pacifique et démocratique menée par le prince Reza Pahlavi, avec pour exemple l’Afrique du Sud de Nelson Mandela.",
+book_soon:"Bientôt sur Amazon",book_h:"Jusqu’à ce que l’Iran soit libre",book_s:"Ma vie et ma mission, par le Dr Nader Dormani",book_p:"Le récit complet : l’Iran qu’il a connu, le pays où il a tout recommencé et la cause qu’il porte depuis toujours.",
+media_h:"Dans ses propres mots",media_p:"Entrevues et articles, en français.",int_h:"Entrevues à la radio",press_h:"Dans la presse",station:"104,7 FM Outaouais",
+intD:["3 mars 2026","14 janvier 2025","24 septembre 2024","13 février 2024"],
+intT:["La transition en Iran, et pourquoi il croit au prince Reza Pahlavi","Ce que la fin des subventions change pour les concessionnaires","La Cité Gatineau et le coût des délais","Pourquoi les projets d’habitation prennent des années"],
+prD:["27 février 2019","27 novembre 2016","29 septembre 2016","13 mai 2016"],
+contact_h:"Prendre contact",contact_p:"Pour les conférences, les médias et les projets de partenariat.",by:"Conçu par",note:"Exemple préparé pour le Dr Dormani, à des fins de révision."},
+fa:{name:"دکتر نادر درمانی",h1:"سازنده. کارآفرین. صدای همیشگی ایرانی آزاد.",
+lead:"دکتر درمانی مجموعه‌ای از کسب‌وکارها را در گاتینو و اتاوا اداره می‌کند و عمری را وقف آزادی ایران کرده است.",
+story_h:"از تهران تا گاتینو",
+story_p:"دکتر درمانی در ایران به دنیا آمد و در دانشگاه تهران پزشکی خواند. پس از انقلاب، در سال ۱۹۷۹ به کانادا آمد و دکترای مهندسی گرفت. او در گاتینو مجموعه‌ای از نمایندگی‌های خودرو بنا کرد، ساختمان تاریخی «شه هانری» را دوباره زنده کرد و ساخت «لا سیته گاتینو» را آغاز کرد؛ مجموعه‌ای مسکونی در بلوار کارفور که نخستین بخش آن برجی ۱۹ طبقه است.",
+dates:[["۱۹۷۹","ورود به کانادا پس از انقلاب"],["۲۰۰۴","خرید ساختمان شه هانری در هال"],["۲۰۱۶","شه هانری دوباره جان می‌گیرد و اتاق بازرگانی گاتینو از او تجلیل می‌کند"],["۲۰۲۶","گفت‌وگو در رادیو ۱۰۴٫۷ دربارهٔ گذار ایران به دموکراسی"]],
+work_h:"آنچه ساخته است",
+works:[["لا سیته گاتینو","مجموعه‌ای مسکونی در بلوار کارفور که با برجی ۱۹ طبقه آغاز شده است."],["شه هانری","بنای شناخته‌شدهٔ هال در خیابان پرومناد دو پورتاژ که بازسازی و به شهر بازگردانده شد."],["خودرو","نمایندگی‌های نیسان، اینفینیتی و میتسوبیشی در منطقهٔ گاتینو."]],
+iran_h:"ایرانی آزاد",iran_q:"آزادی ایران تعهد یک عمر است، نه آرمانی زودگذر.",
+iran_p:"او در مارس ۲۰۲۶ در رادیو ۱۰۴٫۷ از امید خود به گذاری مسالمت‌آمیز و دموکراتیک به رهبری شاهزاده رضا پهلوی گفت و آفریقای جنوبیِ نلسون ماندلا را نمونه آورد.",
+book_soon:"به‌زودی در آمازون",book_h:"تا آزادی ایران",book_s:"زندگی و رسالت من، به قلم دکتر نادر درمانی",book_p:"روایت کامل: ایرانی که می‌شناخت، سرزمینی که در آن از نو آغاز کرد و آرمانی که همیشه با خود داشته است.",
+media_h:"از زبان خودش",media_p:"مصاحبه‌ها و مقاله‌ها، به زبان فرانسه.",int_h:"مصاحبه‌های رادیویی",press_h:"در مطبوعات",station:"رادیو ۱۰۴٫۷ اوتائوئه",
+intD:["۳ مارس ۲۰۲۶","۱۴ ژانویهٔ ۲۰۲۵","۲۴ سپتامبر ۲۰۲۴","۱۳ فوریهٔ ۲۰۲۴"],
+intT:["گذار ایران، و چرا به شاهزاده رضا پهلوی باور دارد","پایان یارانه‌های دولتی برای فروشندگان خودرو چه معنایی دارد","لا سیته گاتینو و بهای تأخیر","چرا ساخت پروژه‌های مسکن سال‌ها طول می‌کشد"],
+prD:["۲۷ فوریهٔ ۲۰۱۹","۲۷ نوامبر ۲۰۱۶","۲۹ سپتامبر ۲۰۱۶","۱۳ مهٔ ۲۰۱۶"],
+contact_h:"تماس",contact_p:"برای سخنرانی، رسانه و همکاری.",by:"طراحی از",note:"نمونه‌ای که برای بازبینی دکتر درمانی تهیه شده است."}
+};
+const $=s=>document.querySelector(s);
+const row=(u,d,s,t,l)=>`<a href="${u}" target="_blank" rel="noopener"><span>${d} · ${s}</span><strong${l?' lang="fr" dir="ltr" style="text-align:start"':''}>${t}</strong></a>`;
+function set(l){
+  const d=T[l],r=document.documentElement;
+  r.lang=l;r.dir=l==='fa'?'rtl':'ltr';
+  document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=d[e.dataset.i]});
+  $('.shot').alt=d.name;
+  $('#dates').innerHTML=d.dates.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
+  $('#works').innerHTML=d.works.map(x=>`<li><h3>${x[0]}</h3><p>${x[1]}</p></li>`).join('');
+  $('#ints').innerHTML=intU.map((u,i)=>row(u,d.intD[i],d.station,d.intT[i])).join('');
+  $('#press').innerHTML=press.map((p,i)=>row(p[1],d.prD[i],'Le Droit',p[0],l!=='fr')).join('');
+  document.querySelectorAll('.langs a').forEach(a=>a.dataset.l===l?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+}
+document.querySelectorAll('.langs a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();set(a.dataset.l);scrollTo(0,0)}));
+const first=(navigator.languages||[navigator.language||'en']).map(x=>x.slice(0,2).toLowerCase()).find(x=>T[x])||'en';
+set(first);
+}
+</script>
+</body>
+</html>
