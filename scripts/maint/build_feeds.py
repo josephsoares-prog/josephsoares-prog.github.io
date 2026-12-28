@@ -89,15 +89,27 @@ def candidates(pages, cfg, lang, today):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    check = '--check' in sys.argv
-    site = 'josephsoares'
-    for i, a in enumerate(sys.argv):
-        if a == '--site' and i + 1 < len(sys.argv):
-            site = sys.argv[i + 1]
+    # Walk argv once, consuming '--site X' as a pair. The site value is identified
+    # by position, never by string: stripping it by string also stripped a
+    # repo_root that happened to be named after the site -- the ordinary sibling
+    # checkout 'build_feeds.py campuscorridor --site campuscorridor' -- leaving no
+    # positional, silently falling back to the default root, and building one
+    # site's feed from another site's pages. Caught in the run of 2026-12-28.
+    argv = sys.argv[1:]
+    args, check, site = [], False, 'josephsoares'
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == '--check':
+            check = True
+        elif a == '--site' and i + 1 < len(argv):
+            site = argv[i + 1]
+            i += 1
         elif a.startswith('--site='):
             site = a.split('=', 1)[1]
-    args = [a for a in args if a != site]
+        elif not a.startswith('--'):
+            args.append(a)
+        i += 1
     if site not in SITES:
         print(f'unknown --site {site!r}; known: {", ".join(SITES)}')
         return 2
