@@ -274,8 +274,12 @@
   .faq details p{padding:0 0 18px;font-size:15.5px}
   .final{padding:56px 0 64px;text-align:center;background:radial-gradient(ellipse 80% 70% at 50% 100%,rgba(224,17,43,.3),rgba(224,17,43,0) 70%),var(--bg);border-top:1px solid var(--line)}
   .final h2{font-size:34px;margin-bottom:22px}
-  .pos-foot{padding:26px 0 40px;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line)}
-  .pos-foot a{color:var(--muted);text-decoration:none;margin:0 9px}
+  .pos-foot{padding:26px 0 40px;color:var(--muted);font-size:13px;text-align:left;border-top:1px solid var(--line)}
+  .pos-foot .wrap{max-width:none;padding:0 clamp(20px,3vw,40px)}
+  .pos-foot .foot-top{display:flex;justify-content:space-between;gap:4px 24px}
+  .pos-foot .foot-links{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:12px}
+  @media(max-width:600px){.pos-foot .foot-top{flex-direction:column}.pos-foot .foot-links{flex-direction:column;gap:12px}}
+  .pos-foot a{color:var(--muted);text-decoration:none}
   .pos-foot a:hover{color:#fff}
   .brandbar{display:flex;justify-content:center;margin:0 0 22px}
   .logo{width:230px;height:auto;color:#fff}
@@ -457,7 +461,10 @@
   <a class="btn" href="#book" data-cta="final">Réserver un appel confidentiel &uarr;</a>
 </div></section>
 
-<div class="pos-foot" role="contentinfo"><div class="wrap">&copy; 2027 Proof of Standing, un service d’IBPROM Corp. <a href="/proof-of-standing-privacy.html" hreflang="en">Confidentialité (en anglais)</a><a href="/proof-of-standing-terms.html" hreflang="en">Conditions (en anglais)</a></div></div>
+<div class="pos-foot" role="contentinfo"><div class="wrap">
+<div class="foot-top"><span>&copy; 2027 Proof of Standing. Tous droits réservés.</span><span>Un service d’IBPROM Corp.</span></div>
+<div class="foot-links"><a href="/proof-of-standing-privacy.html" hreflang="en">Politique de confidentialité (en anglais)</a><a href="/proof-of-standing-terms.html" hreflang="en">Conditions d’utilisation (en anglais)</a></div>
+</div></div>
 <script>
 (function(){
   var WEBHOOK='https://hook.us2.make.com/u4r6ybl4vm325lk8y6ks143wxh204uoy';
