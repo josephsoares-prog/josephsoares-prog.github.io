@@ -10,16 +10,16 @@
   var me = document.currentScript, d = me ? me.dataset : {};
   var KEY = "cookie_choice_v1", KEEP = 365 * 864e5;
   var T = {
-    en: { t: "May we use cookies?", b: "They show us how the site is used and measure our ads. The site works the same if you decline.",
+    en: { t: "May we use cookies to improve the site and measure our ads?", b: "The site works without them.",
           p: "Cookie Policy", y: "Accept", n: "Decline", r: "Cookies",
           on: "You accepted cookies.", off: "You declined cookies.", none: "You have not chosen yet." },
-    fr: { t: "Pouvons-nous utiliser des témoins (cookies)?", b: "Ils nous permettent de comprendre comment le site est utilisé et de mesurer l’efficacité de nos publicités. Le site fonctionne de la même façon si vous refusez.",
+    fr: { t: "Pouvons-nous utiliser des témoins (cookies) pour améliorer le site et mesurer nos publicités?", b: "Le site fonctionne sans eux.",
           p: "Politique sur les témoins (en anglais)", y: "Accepter", n: "Refuser", r: "Témoins",
           on: "Vous avez accepté les témoins.", off: "Vous avez refusé les témoins.", none: "Vous n’avez pas encore fait votre choix." },
-    es: { t: "¿Podemos utilizar cookies?", b: "Nos permiten saber cómo se utiliza el sitio y medir la eficacia de nuestros anuncios. El sitio funciona igual si las rechaza.",
+    es: { t: "¿Podemos utilizar cookies para mejorar el sitio y medir nuestros anuncios?", b: "El sitio funciona sin ellas.",
           p: "Política de cookies (en inglés)", y: "Aceptar", n: "Rechazar", r: "Cookies",
           on: "Ha aceptado las cookies.", off: "Ha rechazado las cookies.", none: "Todavía no ha elegido." },
-    pt: { t: "Podemos utilizar cookies?", b: "Mostram-nos como o site é utilizado e medem o desempenho dos nossos anúncios. O site funciona da mesma forma se recusar.",
+    pt: { t: "Podemos utilizar cookies para melhorar o site e avaliar a eficácia dos nossos anúncios?", b: "O site funciona sem eles.",
           p: "Política de cookies (em inglês)", y: "Aceitar", n: "Recusar", r: "Cookies",
           on: "Aceitou os cookies.", off: "Recusou os cookies.", none: "Ainda não fez a sua escolha." }
   };
@@ -98,6 +98,7 @@
     "background:var(--cb-ink);color:var(--cb-bg);font:inherit;font-weight:600;font-size:15px;line-height:1.2;cursor:pointer}" +
     "#cookie-bar button:hover{opacity:.88}" +
     "#cookie-bar button:focus-visible,#cookie-bar a:focus-visible,[data-cookie-settings]:focus-visible{outline:3px solid #6AA9FF;outline-offset:2px}" +
+    "@media(max-width:759px){#cookie-bar .cb-more{display:none}}" +
     "@media(min-width:760px){#cookie-bar .cb-in{flex-direction:row;align-items:center;gap:28px}#cookie-bar p{flex:1}#cookie-bar button{flex:0 0 auto;min-width:126px}}" +
     "@media(prefers-reduced-motion:reduce){#cookie-bar{transition:none}}@media print{#cookie-bar{display:none}}";
   var pad = "";
@@ -111,7 +112,8 @@
     bar.style.setProperty("--cb-bg", d.bg || "#161616"); bar.style.setProperty("--cb-ink", d.ink || "#ffffff");
     var box = make("div", "", bar); box.className = "cb-in";
     var p = make("p", "", box);
-    make("strong", L.t, p); p.appendChild(document.createTextNode(" " + L.b + " "));
+    make("strong", L.t, p); p.appendChild(document.createTextNode(" "));
+    make("span", L.b + " ", p).className = "cb-more";
     if (d.policy) { var a = make("a", L.p, p); a.href = d.policy; if (/\(/.test(L.p)) a.hreflang = "en"; }
     var g = make("div", "", box); g.className = "cb-btns";
     [["decline", L.n], ["accept", L.y]].forEach(function (x) {
