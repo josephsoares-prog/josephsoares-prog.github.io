@@ -10,7 +10,7 @@
   var me = document.currentScript, d = me ? me.dataset : {};
   var KEY = "cookie_choice_v1", KEEP = 365 * 864e5;
   var T = {
-    en: { t: "May we use cookies?", b: "They show us how the site is used and measure our ads. It works the same if you decline.",
+    en: { t: "May we use cookies?", b: "They show us how the site is used and measure our ads. The site works the same if you decline.",
           p: "Cookie Policy", y: "Accept", n: "Decline", r: "Cookies",
           on: "You accepted cookies.", off: "You declined cookies.", none: "You have not chosen yet." },
     fr: { t: "Pouvons-nous utiliser des témoins (cookies)?", b: "Ils nous permettent de comprendre comment le site est utilisé et de mesurer l’efficacité de nos publicités. Le site fonctionne de la même façon si vous refusez.",
