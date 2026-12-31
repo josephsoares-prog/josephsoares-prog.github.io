@@ -4,6 +4,7 @@
    form code itself is untouched. No names, emails or phone numbers are sent. */
 (function () {
   "use strict";
+  if (window.__nc) return; /* a device marked on /my-device.html is not counted */
   var PIXEL_ID = "1505473806821416";
   var KEY = "ci_consent_v1";
   var loaded = false;
