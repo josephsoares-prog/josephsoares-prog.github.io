@@ -1,5 +1,50 @@
 [
  {
+  "date": "2027-01-02",
+  "long_en": "Saturday, 2 January 2027",
+  "long_fr": "samedi 2 janvier 2027",
+  "count": 19,
+  "lead_en": "Iran Declares Gulf Oil Terminals Off Limits to Tankers From This Morning",
+  "lead_fr": "L’Iran interdit aux pétroliers les terminaux du Golfe dès ce matin",
+  "url": "/brief/2027-01-02.html"
+ },
+ {
+  "date": "2027-01-01",
+  "long_en": "Friday, 1 January 2027",
+  "long_fr": "vendredi 1er janvier 2027",
+  "count": 20,
+  "lead_en": "US and Israel Launch New Strikes on Iran, and Tehran Fires Missiles at Israel",
+  "lead_fr": "Les États-Unis et Israël lancent de nouvelles frappes contre l’Iran, et Téhéran tire des missiles sur Israël",
+  "url": "/brief/2027-01-01.html"
+ },
+ {
+  "date": "2026-12-21",
+  "long_en": "Monday, 21 December 2026",
+  "long_fr": "lundi 21 décembre 2026",
+  "count": 18,
+  "lead_en": "Two More Vessels Struck in Strait of Hormuz as Iran Enforces Its Own Shipping Rules",
+  "lead_fr": "Deux navires de plus touchés dans le détroit d’Ormuz alors que l’Iran impose ses propres règles de navigation",
+  "url": "/brief/2026-12-21.html"
+ },
+ {
+  "date": "2026-12-20",
+  "long_en": "2026-12-20",
+  "long_fr": "2026-12-20",
+  "count": 0,
+  "lead_en": "",
+  "lead_fr": "",
+  "url": "/brief/2026-12-20.html"
+ },
+ {
+  "date": "2026-12-18",
+  "long_en": "Friday, 18 December 2026",
+  "long_fr": "vendredi 18 décembre 2026",
+  "count": 15,
+  "lead_en": "AI Rally Stalls as Micron’s Guidance Cools Sentiment, Record Options Expiry Looms",
+  "lead_fr": "Le rallye de l’IA s’essouffle après les prévisions prudentes de Micron, une expiration record d’options se profile",
+  "url": "/brief/2026-12-18.html"
+ },
+ {
   "date": "2026-12-17",
   "long_en": "Thursday, 17 December 2026",
   "long_fr": "jeudi 17 décembre 2026",
@@ -59,7 +104,7 @@
   "long_fr": "jeudi 10 décembre 2026",
   "count": 14,
   "lead_en": "Fed Raises Rates to 4.00%–4.25% in Unanimous 12-0 Vote, Warsh Says Inflation ‘Too High’",
-  "lead_fr": "La Fed relève son taux à 4,00 %–4,25 % par un vote unanime de 12 voix, Warsh juge l’inflation « trop élevée »",
+  "lead_fr": "La Fed relève son taux à 4,00 %–4,25 % par un vote unanime de 12 voix, Warsh juge l’inflation « trop élevée »",
   "url": "/brief/2026-12-10.html"
  },
  {
@@ -86,7 +131,7 @@
   "long_fr": "lundi 7 décembre 2026",
   "count": 10,
   "lead_en": "CIA Director: Team That Captured Maduro Now Fixed on ‘The Cuba Problem’",
-  "lead_fr": "Le directeur de la CIA : l’équipe qui a capturé Maduro se concentre désormais sur « le problème cubain »",
+  "lead_fr": "Le directeur de la CIA : l’équipe qui a capturé Maduro se concentre désormais sur « le problème cubain »",
   "url": "/brief/2026-12-07.html"
  },
  {
@@ -185,7 +230,7 @@
   "long_fr": "mardi 24 novembre 2026",
   "count": 19,
   "lead_en": "Nvidia's Board Reinstates Jensen Huang as CEO, Citing Government Input on National Security",
-  "lead_fr": "Le conseil de Nvidia réintègre Jensen Huang comme PDG, invoquant l'avis du gouvernement sur la sécurité nationale",
+  "lead_fr": "Le conseil de Nvidia réintègre Jensen Huang comme PDG, invoquant l’avis du gouvernement sur la sécurité nationale",
   "url": "/brief/2026-11-24.html"
  },
  {
@@ -229,7 +274,7 @@
   "long_en": "Wednesday, 18 November 2026",
   "long_fr": "mercredi 18 novembre 2026",
   "count": 20,
-  "lead_en": "US Strikes Iranian Missile Site on Qeshm Island, Citing Self-Defense, as Hormuz Blockade Grinds On",
+  "lead_en": "US Strikes Iranian Missile Site on Qeshm Island, Citing Self-Defence, as Hormuz Blockade Grinds On",
   "lead_fr": "Les États-Unis frappent un site de missiles iranien sur l’île de Qeshm, invoquant la légitime défense, alors que le blocus d’Ormuz se poursuit",
   "url": "/brief/2026-11-18.html"
  },
@@ -319,7 +364,7 @@
   "long_en": "Thursday, 5 November 2026",
   "long_fr": "jeudi 5 novembre 2026",
   "count": 15,
-  "lead_en": "“What We Just Witnessed Was an AI Earthquake”: Voters Revolt Against Data-Center Politics at the Polls",
+  "lead_en": "“What We Just Witnessed Was an AI Earthquake”: Voters Revolt Against Data-Centre Politics at the Polls",
   "lead_fr": "« Ce que nous venons de vivre est un séisme pour l’IA » : les électeurs se révoltent contre la politique des centres de données dans les urnes",
   "url": "/brief/2026-11-05.html"
  },
@@ -347,7 +392,7 @@
   "long_fr": "dimanche 1 novembre 2026",
   "count": 12,
   "lead_en": "US Midterms, Two Days Out: Democrats Need a Net Three House Seats, Four in the Senate, to Flip Congress",
-  "lead_fr": "Élections de mi-mandat américaines, dans deux jours : les démocrates doivent gagner trois sièges nets à la Chambre et quatre au Sénat pour renverser le Congrès",
+  "lead_fr": "Élections de mi-mandat américaines, dans deux jours : les démocrates doivent gagner trois sièges nets à la Chambre et quatre au Sénat pour renverser le Congrès",
   "url": "/brief/2026-11-01.html"
  },
  {
@@ -374,7 +419,7 @@
   "long_fr": "jeudi 29 octobre 2026",
   "count": 16,
   "lead_en": "Tehran Presses 7-Day Hormuz Ceasefire Plan as Trump Rejects It and Vows Strikes Could Resume After Midterms",
-  "lead_fr": "Téhéran insiste sur un plan de cessez-le-feu de 7 jours dans le détroit d'Ormuz, que Trump rejette en évoquant de possibles frappes après les élections de mi-mandat",
+  "lead_fr": "Téhéran insiste sur un plan de cessez-le-feu de 7 jours dans le détroit d’Ormuz, que Trump rejette en évoquant de possibles frappes après les élections de mi-mandat",
   "url": "/brief/2026-10-29.html"
  },
  {
@@ -410,7 +455,7 @@
   "long_fr": "jeudi 23 octobre 2026",
   "count": 20,
   "lead_en": "Wall Street’s AI Trade Cracks as Nasdaq Sinks 2.6%, Chipmakers Lead Rout",
-  "lead_fr": "Le « AI trade » de Wall Street se fissure : le Nasdaq chute de 2,6 %, les fabricants de puces en tête du repli",
+  "lead_fr": "Le « AI trade » de Wall Street se fissure : le Nasdaq chute de 2,6 %, les fabricants de puces en tête du repli",
   "url": "/brief/2026-10-23.html"
  },
  {
@@ -455,7 +500,7 @@
   "long_fr": "dimanche 18 octobre 2026",
   "count": 19,
   "lead_en": "Iran's Hormuz Campaign Crashes Oil Flows as Brent Nears $110",
-  "lead_fr": "La campagne iranienne dans le détroit d'Ormuz fait chuter les flux pétroliers, le Brent approche 110 $",
+  "lead_fr": "La campagne iranienne dans le détroit d’Ormuz fait chuter les flux pétroliers, le Brent approche 110 $",
   "url": "/brief/2026-10-18.html"
  },
  {
@@ -464,7 +509,7 @@
   "long_fr": "samedi 17 octobre 2026",
   "count": 12,
   "lead_en": "Fourth Tanker Struck in the Strait of Hormuz as Iran's Shipping Campaign Grinds On",
-  "lead_fr": "Un quatrième pétrolier touché dans le détroit d'Ormuz alors que la campagne iranienne contre le transport maritime se poursuit",
+  "lead_fr": "Un quatrième pétrolier touché dans le détroit d’Ormuz alors que la campagne iranienne contre le transport maritime se poursuit",
   "url": "/brief/2026-10-17.html"
  },
  {
@@ -473,7 +518,7 @@
   "long_fr": "vendredi 16 octobre 2026",
   "count": 22,
   "lead_en": "Iran Shifts Tactics in the Strait of Hormuz to Keep Oil Prices High Through the US Midterms",
-  "lead_fr": "L'Iran change de tactique dans le détroit d'Ormuz pour maintenir le prix du pétrole élevé jusqu'aux élections de mi-mandat américaines",
+  "lead_fr": "L’Iran change de tactique dans le détroit d’Ormuz pour maintenir le prix du pétrole élevé jusqu’aux élections de mi-mandat américaines",
   "url": "/brief/2026-10-16.html"
  },
  {
@@ -482,7 +527,7 @@
   "long_fr": "jeudi 15 octobre 2026",
   "count": 26,
   "lead_en": "Oil Slides as Washington Weighs Easing Sanctions on Russia's 'Shadow Fleet'",
-  "lead_fr": "Le pétrole recule alors que Washington envisage d'alléger les sanctions sur la « flotte fantôme » russe",
+  "lead_fr": "Le pétrole recule alors que Washington envisage d’alléger les sanctions sur la « flotte fantôme » russe",
   "url": "/brief/2026-10-15.html"
  },
  {
@@ -491,7 +536,7 @@
   "long_fr": "mercredi 14 octobre 2026",
   "count": 18,
   "lead_en": "Houthi Missile Strike Kills 12 at Riyadh Airport in Deadliest Attack on Saudi Arabia in a Decade",
-  "lead_fr": "Une frappe de missile houthie tue 12 personnes à l'aéroport de Riyad, l'attaque la plus meurtrière contre l'Arabie saoudite depuis dix ans",
+  "lead_fr": "Une frappe de missile houthie tue 12 personnes à l’aéroport de Riyad, l’attaque la plus meurtrière contre l’Arabie saoudite depuis dix ans",
   "url": "/brief/2026-10-14.html"
  },
  {
@@ -527,7 +572,7 @@
   "long_fr": "jeudi 8 octobre 2026",
   "count": 18,
   "lead_en": "Pentagon Orders CENTCOM Ready for Iran Strikes, Timing Tied to Midterms",
-  "lead_fr": "Le Pentagone ordonne au CENTCOM de se préparer à frapper l'Iran, le calendrier lié aux élections de mi-mandat",
+  "lead_fr": "Le Pentagone ordonne au CENTCOM de se préparer à frapper l’Iran, le calendrier lié aux élections de mi-mandat",
   "url": "/brief/2026-10-08.html"
  },
  {
@@ -554,7 +599,7 @@
   "long_fr": "lundi 5 octobre 2026",
   "count": 13,
   "lead_en": "Yemeni forces launch major offensive on the Houthis as Iran says there is 'no military solution' to its war with the US",
-  "lead_fr": "Les forces yéménites lancent une offensive majeure contre les Houthis tandis que l'Iran affirme qu'il n'existe « aucune solution militaire » à sa guerre avec les États-Unis",
+  "lead_fr": "Les forces yéménites lancent une offensive majeure contre les Houthis tandis que l’Iran affirme qu’il n’existe « aucune solution militaire » à sa guerre avec les États-Unis",
   "url": "/brief/2026-10-05.html"
  },
  {
@@ -563,7 +608,7 @@
   "long_fr": "dimanche 4 octobre 2026",
   "count": 16,
   "lead_en": "Houthis claim missile and drone strike on Aramco facility in Riyadh as Yemen's war intensifies",
-  "lead_fr": "Les Houthis revendiquent une frappe de missiles et de drones sur une installation d'Aramco à Riyad, alors que la guerre au Yémen s'intensifie",
+  "lead_fr": "Les Houthis revendiquent une frappe de missiles et de drones sur une installation d’Aramco à Riyad, alors que la guerre au Yémen s’intensifie",
   "url": "/brief/2026-10-04.html"
  },
  {
@@ -572,7 +617,7 @@
   "long_fr": "samedi 3 octobre 2026",
   "count": 16,
   "lead_en": "US adds just 29,000 jobs in September, unemployment rises to 4.2%, a week after the Fed's first hike since 2023",
-  "lead_fr": "Les États-Unis n'ajoutent que 29 000 emplois en septembre, le chômage grimpe à 4,2 %, une semaine après la première hausse de taux de la Fed depuis 2023",
+  "lead_fr": "Les États-Unis n’ajoutent que 29 000 emplois en septembre, le chômage grimpe à 4,2 %, une semaine après la première hausse de taux de la Fed depuis 2023",
   "url": "/brief/2026-10-03.html"
  },
  {
@@ -671,7 +716,7 @@
   "long_fr": "lundi 21 septembre 2026",
   "count": 18,
   "lead_en": "Trump-Xi summit set for September 24 in Washington as $14 billion Taiwan arms package, $1 trillion China trade surplus loom",
-  "lead_fr": "Le sommet Trump-Xi prévu le 24 septembre à Washington, entre un colis d'armement de 14 milliards $ pour Taïwan et un excédent commercial chinois de 1 000 milliards $",
+  "lead_fr": "Le sommet Trump-Xi prévu le 24 septembre à Washington, entre un colis d’armement de 14 milliards $ pour Taïwan et un excédent commercial chinois de 1 000 milliards $",
   "url": "/brief/2026-09-21.html"
  },
  {
@@ -707,7 +752,7 @@
   "long_fr": "jeudi 17 septembre 2026",
   "count": 22,
   "lead_en": "Fed hikes to 3.75%-4% under Warsh, pencils in no cuts through 2027 as Trump attacks his own pick",
-  "lead_fr": "La Fed relève ses taux à 3,75-4 % sous Warsh, n'envisage aucune baisse avant 2027, alors que Trump attaque son propre choix",
+  "lead_fr": "La Fed relève ses taux à 3,75-4 % sous Warsh, n’envisage aucune baisse avant 2027, alors que Trump attaque son propre choix",
   "url": "/brief/2026-09-17.html"
  },
  {
@@ -725,7 +770,7 @@
   "long_fr": "mardi 15 septembre 2026",
   "count": 23,
   "lead_en": "Saudi Arabia shuts its 4-5 million bpd East-West pipeline after a drone attack from Iraq, sending Brent past $104",
-  "lead_fr": "L'Arabie saoudite ferme son oléoduc Est-Ouest de 4 à 5 millions de barils/jour après une attaque de drones depuis l'Irak, propulsant le Brent au-delà de 104 $",
+  "lead_fr": "L’Arabie saoudite ferme son oléoduc Est-Ouest de 4 à 5 millions de barils/jour après une attaque de drones depuis l’Irak, propulsant le Brent au-delà de 104 $",
   "url": "/brief/2026-09-15.html"
  },
  {
@@ -734,7 +779,7 @@
   "long_fr": "lundi 14 septembre 2026",
   "count": 14,
   "lead_en": "Saudi Arabia shuts its 1,200km East-West pipeline after a drone attack from Iraq, pushing Brent past $104",
-  "lead_fr": "L'Arabie saoudite ferme son oléoduc Est-Ouest de 1 200 km après une attaque de drones depuis l'Irak, portant le Brent au-delà de 104 $",
+  "lead_fr": "L’Arabie saoudite ferme son oléoduc Est-Ouest de 1 200 km après une attaque de drones depuis l’Irak, portant le Brent au-delà de 104 $",
   "url": "/brief/2026-09-14.html"
  },
  {
@@ -743,7 +788,7 @@
   "long_fr": "dimanche 13 septembre 2026",
   "count": 19,
   "lead_en": "US inflation holds at 3.4% in August, pushing Fed hike odds for the September 16 decision to nearly 80%",
-  "lead_fr": "L'inflation américaine se maintient à 3,4 % en août, portant à près de 80 % les probabilités d'une hausse de la Fed le 16 septembre",
+  "lead_fr": "L’inflation américaine se maintient à 3,4 % en août, portant à près de 80 % les probabilités d’une hausse de la Fed le 16 septembre",
   "url": "/brief/2026-09-13.html"
  },
  {
@@ -761,7 +806,7 @@
   "long_fr": "vendredi 11 septembre 2026",
   "count": 24,
   "lead_en": "US destroys five Iranian tankers as Iran strikes a Jordanian air base",
-  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l'Iran frappe une base aérienne jordanienne",
+  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l’Iran frappe une base aérienne jordanienne",
   "url": "/brief/2026-09-11.html"
  },
  {
@@ -770,7 +815,7 @@
   "long_fr": "jeudi 10 septembre 2026",
   "count": 23,
   "lead_en": "US destroys five Iranian tankers as Iran strikes a Jordanian air base and threatens further attacks on US warships",
-  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l'Iran frappe une base aérienne jordanienne et menace de nouvelles attaques contre des navires américains",
+  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l’Iran frappe une base aérienne jordanienne et menace de nouvelles attaques contre des navires américains",
   "url": "/brief/2026-09-10.html"
  },
  {
@@ -779,7 +824,7 @@
   "long_fr": "mercredi 9 septembre 2026",
   "count": 23,
   "lead_en": "US destroys five Iranian tankers as Iran strikes a Jordanian air base and claims hits on two US destroyers",
-  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l'Iran frappe une base aérienne jordanienne et revendique des tirs sur deux destroyers américains",
+  "lead_fr": "Les États-Unis détruisent cinq pétroliers iraniens alors que l’Iran frappe une base aérienne jordanienne et revendique des tirs sur deux destroyers américains",
   "url": "/brief/2026-09-09.html"
  },
  {
@@ -788,7 +833,7 @@
   "long_fr": "mardi 8 septembre 2026",
   "count": 20,
   "lead_en": "Iran nears a Hormuz 'exclusion zone' and a transit pact with Oman as the US-Iran tanker war grinds into its fourth month",
-  "lead_fr": "L'Iran approche d'une « zone d'exclusion » à Ormuz et d'un pacte de transit avec Oman alors que la guerre des pétroliers américano-iranienne entre dans son quatrième mois",
+  "lead_fr": "L’Iran approche d’une « zone d’exclusion » à Ormuz et d’un pacte de transit avec Oman alors que la guerre des pétroliers américano-iranienne entre dans son quatrième mois",
   "url": "/brief/2026-09-08.html"
  },
  {
@@ -797,7 +842,7 @@
   "long_fr": "lundi 7 septembre 2026",
   "count": 20,
   "lead_en": "Iran declares a restricted Gulf zone as the IRGC claims fresh strikes on US warships and Washington sinks more tankers",
-  "lead_fr": "L'Iran décrète une zone d'exclusion dans le Golfe alors que les Gardiens revendiquent de nouvelles frappes sur des navires américains et que Washington coule d'autres pétroliers",
+  "lead_fr": "L’Iran décrète une zone d’exclusion dans le Golfe alors que les Gardiens revendiquent de nouvelles frappes sur des navires américains et que Washington coule d’autres pétroliers",
   "url": "/brief/2026-09-07.html"
  },
  {
@@ -815,7 +860,7 @@
   "long_fr": "samedi 5 septembre 2026",
   "count": 35,
   "lead_en": "US strike hits an Iranian tanker off Kharg Island, Iran's main crude export terminal",
-  "lead_fr": "Une frappe américaine touche un pétrolier iranien au large de l'île de Kharg, principal terminal d'exportation de brut iranien",
+  "lead_fr": "Une frappe américaine touche un pétrolier iranien au large de l’île de Kharg, principal terminal d’exportation de brut iranien",
   "url": "/brief/2026-09-05.html"
  },
  {
@@ -824,7 +869,7 @@
   "long_fr": "vendredi 4 septembre 2026",
   "count": 33,
   "lead_en": "South Korea prepares a naval deployment to the Strait of Hormuz as US pressure mounts",
-  "lead_fr": "La Corée du Sud prépare un déploiement naval dans le détroit d'Ormuz sous la pression américaine",
+  "lead_fr": "La Corée du Sud prépare un déploiement naval dans le détroit d’Ormuz sous la pression américaine",
   "url": "/brief/2026-09-04.html"
  },
  {
@@ -842,7 +887,7 @@
   "long_fr": "mardi 1er septembre 2026",
   "count": 21,
   "lead_en": "Iran retaliates against Jordan and the UAE after US strikes on Hormuz, ending a month-long lull",
-  "lead_fr": "L'Iran riposte contre la Jordanie et les Émirats après des frappes américaines sur Ormuz, mettant fin à un mois d'accalmie",
+  "lead_fr": "L’Iran riposte contre la Jordanie et les Émirats après des frappes américaines sur Ormuz, mettant fin à un mois d’accalmie",
   "url": "/brief/2026-09-01.html"
  },
  {
@@ -851,7 +896,7 @@
   "long_fr": "lundi 31 août 2026",
   "count": 28,
   "lead_en": "US strikes Iranian rocket launchers preparing to mine the Strait of Hormuz, first military action in weeks",
-  "lead_fr": "Les États-Unis frappent des lance-roquettes iraniens qui préparaient un minage du détroit d'Ormuz, première action militaire depuis des semaines",
+  "lead_fr": "Les États-Unis frappent des lance-roquettes iraniens qui préparaient un minage du détroit d’Ormuz, première action militaire depuis des semaines",
   "url": "/brief/2026-08-31.html"
  },
  {
@@ -869,7 +914,7 @@
   "long_fr": "samedi 29 août 2026",
   "count": 26,
   "lead_en": "Oil slides as Iran-Oman corridor talks advance and Hormuz risk is repriced",
-  "lead_fr": "Le pétrole recule alors que le corridor Iran-Oman avance et qu'Ormuz est reévalué",
+  "lead_fr": "Le pétrole recule alors que le corridor Iran-Oman avance et qu’Ormuz est reévalué",
   "url": "/brief/2026-08-29.html"
  },
  {
@@ -887,7 +932,7 @@
   "long_fr": "jeudi 27 août 2026",
   "count": 30,
   "lead_en": "Another tanker struck off Oman as Hormuz transits collapse and Qatar pushes new talks",
-  "lead_fr": "Un autre pétrolier frappé au large d'Oman alors que les transits d'Ormuz s'effondrent et que le Qatar relance les pourparlers",
+  "lead_fr": "Un autre pétrolier frappé au large d’Oman alors que les transits d’Ormuz s’effondrent et que le Qatar relance les pourparlers",
   "url": "/brief/2026-08-27.html"
  },
  {
@@ -896,7 +941,7 @@
   "long_fr": "mercredi 26 août 2026",
   "count": 32,
   "lead_en": "Iran and Oman prepare a Hormuz management deal as Washington holds back secondary sanctions",
-  "lead_fr": "L'Iran et Oman préparent un accord de gestion d'Ormuz alors que Washington retient ses sanctions secondaires",
+  "lead_fr": "L’Iran et Oman préparent un accord de gestion d’Ormuz alors que Washington retient ses sanctions secondaires",
   "url": "/brief/2026-08-26.html"
  },
  {
@@ -905,7 +950,7 @@
   "long_fr": "mardi 25 août 2026",
   "count": 32,
   "lead_en": "Ottawa unveils its domestic tariff response: loans, tax deferrals and export support",
-  "lead_fr": "Ottawa dévoile sa réponse tarifaire intérieure : prêts, reports d'impôt et soutien à l'exportation",
+  "lead_fr": "Ottawa dévoile sa réponse tarifaire intérieure : prêts, reports d’impôt et soutien à l’exportation",
   "url": "/brief/2026-08-25.html"
  },
  {
@@ -914,7 +959,7 @@
   "long_fr": "samedi 22 août 2026",
   "count": 30,
   "lead_en": "US-Canada trade talks collapse at the deadline and the 50% tariff takes effect",
-  "lead_fr": "Les négociations commerciales Canada-États-Unis échouent à l'échéance et le tarif de 50 % entre en vigueur",
+  "lead_fr": "Les négociations commerciales Canada-États-Unis échouent à l’échéance et le tarif de 50 % entre en vigueur",
   "url": "/brief/2026-08-22.html"
  },
  {
@@ -950,7 +995,7 @@
   "long_fr": "mardi 18 août 2026",
   "count": 30,
   "lead_en": "Washington's 50% tariff on Canadian goods lands tomorrow and small exporters say it could halve their sales",
-  "lead_fr": "Le tarif de 50 % de Washington sur les produits canadiens entre en vigueur demain et de petits exportateurs disent qu'il pourrait réduire leurs ventes de moitié",
+  "lead_fr": "Le tarif de 50 % de Washington sur les produits canadiens entre en vigueur demain et de petits exportateurs disent qu’il pourrait réduire leurs ventes de moitié",
   "url": "/brief/2026-08-18.html"
  },
  {
@@ -959,7 +1004,7 @@
   "long_fr": "lundi 17 août 2026",
   "count": 30,
   "lead_en": "Strait of Hormuz shipping grinds to a halt as the US-Iran ceasefire expires with no deal in sight",
-  "lead_fr": "Le trafic maritime dans le détroit d'Ormuz s'arrête net alors que le cessez-le-feu américano-iranien expire sans accord en vue",
+  "lead_fr": "Le trafic maritime dans le détroit d’Ormuz s’arrête net alors que le cessez-le-feu américano-iranien expire sans accord en vue",
   "url": "/brief/2026-08-17.html"
  },
  {
@@ -968,7 +1013,7 @@
   "long_fr": "dimanche 16 août 2026",
   "count": 21,
   "lead_en": "Canada's 50% tariff deadline is three days out as US negotiators offer Carney and Trump 'options' — not a deal",
-  "lead_fr": "L'échéance du tarif de 50 % du Canada n'est plus qu'à trois jours : les négociateurs américains proposent des « options » à Carney et Trump — pas un accord",
+  "lead_fr": "L’échéance du tarif de 50 % du Canada n’est plus qu’à trois jours : les négociateurs américains proposent des « options » à Carney et Trump — pas un accord",
   "url": "/brief/2026-08-16.html"
  },
  {
@@ -977,7 +1022,7 @@
   "long_fr": "samedi 15 août 2026",
   "count": 33,
   "lead_en": "UAE tankers hit and a carrier group inbound: the Hormuz war escalates as Trump vows to declare the strait US territory",
-  "lead_fr": "Pétroliers émiratis frappés et porte-avions en route : la guerre d'Ormuz s'intensifie alors que Trump promet de déclarer le détroit territoire américain",
+  "lead_fr": "Pétroliers émiratis frappés et porte-avions en route : la guerre d’Ormuz s’intensifie alors que Trump promet de déclarer le détroit territoire américain",
   "url": "/brief/2026-08-15.html"
  },
  {
@@ -986,7 +1031,7 @@
   "long_fr": "jeudi 13 août 2026",
   "count": 29,
   "lead_en": "Trump insists the US controls the Strait of Hormuz as shipping traffic sinks to a three-month low",
-  "lead_fr": "Trump insiste sur un controle americain du detroit d'Ormuz alors que le trafic maritime tombe a son plus bas en trois mois",
+  "lead_fr": "Trump insiste sur un controle americain du detroit d’Ormuz alors que le trafic maritime tombe a son plus bas en trois mois",
   "url": "/brief/2026-08-13.html"
  },
  {
@@ -1013,7 +1058,7 @@
   "long_fr": "lundi 10 août 2026",
   "count": 21,
   "lead_en": "An Iranian missile hits an ADNOC tanker in the Strait of Hormuz — the 16th strike on the state carrier's fleet since the war began — as the UAE and Qatar demand Tehran reopen the strait unconditionally",
-  "lead_fr": "Un missile iranien frappe un pétrolier de l'ADNOC dans le détroit d'Ormuz — la 16e attaque contre la flotte du transporteur d'État depuis le début de la guerre — alors que les Émirats et le Qatar exigent que Téhéran rouvre le détroit sans condition",
+  "lead_fr": "Un missile iranien frappe un pétrolier de l’ADNOC dans le détroit d’Ormuz — la 16e attaque contre la flotte du transporteur d’État depuis le début de la guerre — alors que les Émirats et le Qatar exigent que Téhéran rouvre le détroit sans condition",
   "url": "/brief/2026-08-10.html"
  },
  {
@@ -1022,7 +1067,7 @@
   "long_fr": "dimanche 9 août 2026",
   "count": 27,
   "lead_en": "Iran's Supreme National Security Council sets sweeping new conditions for reopening Hormuz — end the war, withdraw US forces, pay reparations, unfreeze assets",
-  "lead_fr": "Le Conseil suprême de sécurité nationale iranien pose de vastes nouvelles conditions à la réouverture d'Ormuz — fin de la guerre, retrait des forces américaines, réparations, dégel des avoirs",
+  "lead_fr": "Le Conseil suprême de sécurité nationale iranien pose de vastes nouvelles conditions à la réouverture d’Ormuz — fin de la guerre, retrait des forces américaines, réparations, dégel des avoirs",
   "url": "/brief/2026-08-09.html"
  },
  {
@@ -1031,7 +1076,7 @@
   "long_fr": "samedi 8 août 2026",
   "count": 21,
   "lead_en": "US employers shed 23,000 jobs in July against forecasts of an 80,000 gain, with unemployment easing to 4.1% and labour-force participation at a five-year low of 61.4%",
-  "lead_fr": "Les employeurs américains ont supprimé 23 000 emplois en juillet, alors qu'on attendait 80 000 créations, le chômage refluant à 4,1 % et le taux d'activité tombant à un creux de cinq ans de 61,4 %",
+  "lead_fr": "Les employeurs américains ont supprimé 23 000 emplois en juillet, alors qu’on attendait 80 000 créations, le chômage refluant à 4,1 % et le taux d’activité tombant à un creux de cinq ans de 61,4 %",
   "url": "/brief/2026-08-08.html"
  },
  {
@@ -1040,7 +1085,7 @@
   "long_fr": "vendredi 7 août 2026",
   "count": 20,
   "lead_en": "Wall Street braces for the July jobs report, the day's one scheduled catalyst, with hiring seen rebounding to about 120,000 but unemployment ticking up to 4.3%",
-  "lead_fr": "Wall Street se prépare au rapport américain de l'emploi de juillet, seul catalyseur programmé du jour, l'embauche devant rebondir à environ 120 000 mais le chômage grimpant à 4,3 %",
+  "lead_fr": "Wall Street se prépare au rapport américain de l’emploi de juillet, seul catalyseur programmé du jour, l’embauche devant rebondir à environ 120 000 mais le chômage grimpant à 4,3 %",
   "url": "/brief/2026-08-07.html"
  },
  {
@@ -1048,7 +1093,7 @@
   "long_en": "Thursday, 6 August 2026",
   "long_fr": "jeudi 6 août 2026",
   "count": 25,
-  "lead_en": "Iran and Oman reach an understanding on the Hormuz shipping route as both sides finalise joint-management arrangements",
+  "lead_en": "Iran and Oman reach an understanding on the Hormuz shipping route as both sides finalize joint-management arrangements",
   "lead_fr": "L’Iran et Oman s’entendent sur la route de navigation d’Ormuz, les deux parties finalisant la gestion conjointe du passage",
   "url": "/brief/2026-08-06.html"
  },
@@ -1076,7 +1121,7 @@
   "long_fr": "lundi 3 août 2026",
   "count": 17,
   "lead_en": "AstraZeneca and Bristol Myers Squibb are in early talks on a roughly $400 billion merger that would create one of the world's largest drugmakers",
-  "lead_fr": "AstraZeneca et Bristol Myers Squibb mènent des pourparlers préliminaires en vue d'une fusion d'environ 400 milliards $ qui créerait l'un des plus grands laboratoires pharmaceutiques du monde",
+  "lead_fr": "AstraZeneca et Bristol Myers Squibb mènent des pourparlers préliminaires en vue d’une fusion d’environ 400 milliards $ qui créerait l’un des plus grands laboratoires pharmaceutiques du monde",
   "url": "/brief/2026-08-03.html"
  },
  {
@@ -1085,7 +1130,7 @@
   "long_fr": "dimanche 2 août 2026",
   "count": 18,
   "lead_en": "Canada's 35% US tariff is now in force after the August 1 deadline passed with no deal — but CUSMA-compliant goods, close to 90% of exports, remain exempt",
-  "lead_fr": "Le tarif américain de 35 % sur le Canada est désormais en vigueur, l'échéance du 1er août étant passée sans accord — mais les biens conformes à l'ACEUM, près de 90 % des exportations, restent exemptés",
+  "lead_fr": "Le tarif américain de 35 % sur le Canada est désormais en vigueur, l’échéance du 1er août étant passée sans accord — mais les biens conformes à l’ACEUM, près de 90 % des exportations, restent exemptés",
   "url": "/brief/2026-08-02.html"
  },
  {
@@ -1094,7 +1139,7 @@
   "long_fr": "samedi 1er août 2026",
   "count": 20,
   "lead_en": "Deadline day: Trump's threatened 35% tariff on Canada takes hold as talks run to the wire — but CUSMA-compliant goods, close to 90% of exports, stay exempt",
-  "lead_fr": "Jour d'échéance : le tarif de 35 % dont Trump menace le Canada entre en vigueur alors que les pourparlers filent jusqu'au bout — mais les biens conformes à l'ACEUM, près de 90 % des exportations, restent exemptés",
+  "lead_fr": "Jour d’échéance : le tarif de 35 % dont Trump menace le Canada entre en vigueur alors que les pourparlers filent jusqu’au bout — mais les biens conformes à l’ACEUM, près de 90 % des exportations, restent exemptés",
   "url": "/brief/2026-08-01.html"
  },
  {
@@ -1103,7 +1148,7 @@
   "long_fr": "vendredi 31 juillet 2026",
   "count": 19,
   "lead_en": "Amazon jumps about 10% after a Q2 beat — AWS revenue hits $42.23 billion, up 37% and its fastest since 2021, and its AI-chip business clears a $25 billion run rate",
-  "lead_fr": "Amazon bondit d'environ 10 % après un dépassement au T2 — les revenus d'AWS atteignent 42,23 milliards $, en hausse de 37 % et à leur rythme le plus rapide depuis 2021, et son activité de puces d'IA franchit un rythme annualisé de 25 milliards $",
+  "lead_fr": "Amazon bondit d’environ 10 % après un dépassement au T2 — les revenus d’AWS atteignent 42,23 milliards $, en hausse de 37 % et à leur rythme le plus rapide depuis 2021, et son activité de puces d’IA franchit un rythme annualisé de 25 milliards $",
   "url": "/brief/2026-07-31.html"
  },
  {
@@ -1112,7 +1157,7 @@
   "long_fr": "jeudi 30 juillet 2026",
   "count": 18,
   "lead_en": "The Fed holds at 3.50-3.75% for a fifth meeting, but the split is the story: three officials dissent for a HIKE, not the cut the president wants",
-  "lead_fr": "La Fed maintient à 3,50-3,75 % pour une cinquième réunion, mais c'est la fracture qui compte : trois responsables dissident en faveur d'une HAUSSE, non de la baisse voulue par le président",
+  "lead_fr": "La Fed maintient à 3,50-3,75 % pour une cinquième réunion, mais c’est la fracture qui compte : trois responsables dissident en faveur d’une HAUSSE, non de la baisse voulue par le président",
   "url": "/brief/2026-07-30.html"
  },
  {
@@ -1121,7 +1166,7 @@
   "long_fr": "mercredi 29 juillet 2026",
   "count": 21,
   "lead_en": "The Fed decides today and is widely expected to hold at 3.50-3.75% for a fifth straight meeting — with the statement's language, not the level, the market's real signal",
-  "lead_fr": "La Fed tranche aujourd'hui et devrait, selon un large consensus, maintenir à 3,50-3,75 % pour une cinquième réunion d'affilée — le libellé du communiqué, non le niveau, étant le vrai signal pour le marché",
+  "lead_fr": "La Fed tranche aujourd’hui et devrait, selon un large consensus, maintenir à 3,50-3,75 % pour une cinquième réunion d’affilée — le libellé du communiqué, non le niveau, étant le vrai signal pour le marché",
   "url": "/brief/2026-07-29.html"
  },
  {
@@ -1130,7 +1175,7 @@
   "long_fr": "mardi 28 juillet 2026",
   "count": 26,
   "lead_en": "US-Iran fighting stays paused for a third day, but Tehran calls the talks 'fabricated' as Netanyahu heads to the White House to plot the next phase",
-  "lead_fr": "Les combats américano-iraniens restent suspendus pour un troisième jour, mais Téhéran qualifie les pourparlers de « fabriqués » tandis que Netanyahou gagne la Maison-Blanche pour planifier la suite",
+  "lead_fr": "Les combats américano-iraniens restent suspendus pour un troisième jour, mais Téhéran qualifie les pourparlers de « fabriqués » tandis que Netanyahou gagne la Maison-Blanche pour planifier la suite",
   "url": "/brief/2026-07-28.html"
  },
  {
@@ -1139,7 +1184,7 @@
   "long_fr": "lundi 27 juillet 2026",
   "count": 20,
   "lead_en": "The US-Iran war goes quiet for a second straight day as Oman brokers talks and a Hormuz shipping compromise takes shape",
-  "lead_fr": "La guerre américano-iranienne fait silence pour un deuxième jour d'affilée, Oman négociant un accord tandis qu'un compromis sur la navigation dans le détroit d'Ormuz prend forme",
+  "lead_fr": "La guerre américano-iranienne fait silence pour un deuxième jour d’affilée, Oman négociant un accord tandis qu’un compromis sur la navigation dans le détroit d’Ormuz prend forme",
   "url": "/brief/2026-07-27.html"
  },
  {
@@ -1148,7 +1193,7 @@
   "long_fr": "dimanche 26 juillet 2026",
   "count": 19,
   "lead_en": "The US-Iran war grinds into a third week as Washington strikes Iran again, Tehran hits Gulf bases, and Trump threatens to bomb Iranian infrastructure over Hormuz",
-  "lead_fr": "La guerre américano-iranienne entre dans sa troisième semaine : Washington frappe de nouveau l'Iran, Téhéran vise des bases du Golfe et Trump menace de bombarder les infrastructures iraniennes à propos d'Ormuz",
+  "lead_fr": "La guerre américano-iranienne entre dans sa troisième semaine : Washington frappe de nouveau l’Iran, Téhéran vise des bases du Golfe et Trump menace de bombarder les infrastructures iraniennes à propos d’Ormuz",
   "url": "/brief/2026-07-26.html"
  },
  {
@@ -1157,7 +1202,7 @@
   "long_fr": "samedi 25 juillet 2026",
   "count": 21,
   "lead_en": "The US carries out a 13th straight night of strikes on Iran as Tehran hits US targets in Bahrain, Kuwait and Jordan and rejects a ceasefire",
-  "lead_fr": "Les États-Unis mènent une treizième nuit consécutive de frappes sur l'Iran, tandis que Téhéran vise des cibles américaines à Bahreïn, au Koweït et en Jordanie et rejette un cessez-le-feu",
+  "lead_fr": "Les États-Unis mènent une treizième nuit consécutive de frappes sur l’Iran, tandis que Téhéran vise des cibles américaines à Bahreïn, au Koweït et en Jordanie et rejette un cessez-le-feu",
   "url": "/brief/2026-07-25.html"
  },
  {
@@ -1175,7 +1220,7 @@
   "long_fr": "jeudi 23 juillet 2026",
   "count": 22,
   "lead_en": "Trump vows to destroy an Iranian bridge or power plant for every ship Iran hits in Hormuz",
-  "lead_fr": "Trump promet de détruire un pont ou une centrale iranienne pour chaque navire touché par l'Iran dans le détroit d'Ormuz",
+  "lead_fr": "Trump promet de détruire un pont ou une centrale iranienne pour chaque navire touché par l’Iran dans le détroit d’Ormuz",
   "url": "/brief/2026-07-23.html"
  },
  {
@@ -1184,7 +1229,7 @@
   "long_fr": "mercredi 22 juillet 2026",
   "count": 20,
   "lead_en": "US strikes Iran again as a tanker is hit in Hormuz; a 10-day ceasefire moves into focus",
-  "lead_fr": "Nouvelles frappes américaines sur l'Iran; un pétrolier touché dans le détroit d'Ormuz; un cessez-le-feu de 10 jours se dessine",
+  "lead_fr": "Nouvelles frappes américaines sur l’Iran; un pétrolier touché dans le détroit d’Ormuz; un cessez-le-feu de 10 jours se dessine",
   "url": "/brief/2026-07-22.html"
  },
  {
@@ -1193,7 +1238,7 @@
   "long_fr": "mardi 21 juillet 2026",
   "count": 20,
   "lead_en": "US strikes Iran again as a tanker is hit in Hormuz; a 10-day ceasefire moves into focus",
-  "lead_fr": "Nouvelles frappes américaines sur l'Iran; un pétrolier touché dans le détroit d'Ormuz; un cessez-le-feu de 10 jours se dessine",
+  "lead_fr": "Nouvelles frappes américaines sur l’Iran; un pétrolier touché dans le détroit d’Ormuz; un cessez-le-feu de 10 jours se dessine",
   "url": "/brief/2026-07-21.html"
  },
  {
@@ -1256,7 +1301,7 @@
   "long_fr": "mardi 14 juillet 2026",
   "count": 34,
   "lead_en": "Iran strikes two UAE tankers in the Strait of Hormuz, killing a crew member",
-  "lead_fr": "L'Iran frappe deux pétroliers émiratis dans le détroit d'Ormuz, tuant un membre d'équipage",
+  "lead_fr": "L’Iran frappe deux pétroliers émiratis dans le détroit d’Ormuz, tuant un membre d’équipage",
   "url": "/brief/2026-07-14.html"
  }
 ]

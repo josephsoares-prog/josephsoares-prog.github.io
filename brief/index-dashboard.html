@@ -231,10 +231,58 @@ function setLang(l){LANG=l;document.documentElement.lang=l;
   try{localStorage.setItem('js-lang',l);}catch(e){}
   if(STORIES.length)render();
 }
-fetch('/brief/archive-data/stories.json').then(function(r){return r.json();}).then(function(d){
-  STORIES=d;
+// stories.json is the long record, rebuilt by brief/archive-data/build_archive.py.
+// Any edition it does not hold yet is read straight from that edition's own page, so
+// the dashboard stays current on days when the large data file is not republished.
+// readEdition() reads the same item markup as build_archive.py: keep the two in step.
+function readEdition(date){
+  return fetch('/brief/'+date+'.html').then(function(r){return r.ok?r.text():'';}).then(function(t){
+    var doc=new DOMParser().parseFromString(t,'text/html');
+    function at(n,a){return n?(n.getAttribute(a)||''):'';}
+    return Array.prototype.map.call(doc.querySelectorAll('article.cb-item'),function(it){
+      var q=function(s){return it.querySelector(s);};
+      var tag=q('.cb-tag'),hl=q('.cb-headline a'),bl=q('.cb-bluf'),rk=q('.cb-rank');
+      var src=(q('.cb-source')?q('.cb-source').textContent:'').replace(/\s+/g,' ').trim();
+      var m=src.match(/^(.+?)\s*·\s*(\S+)/);
+      return {date:date,rank:parseInt(rk?rk.textContent:'',10)||99,
+        tag_en:at(tag,'data-en'),tag_fr:at(tag,'data-fr'),
+        headline_en:at(hl,'data-en'),headline_fr:at(hl,'data-fr'),
+        outlet:m?m[1].trim():'',domain:m?m[2]:'',url:at(hl,'href'),
+        bluf_en:at(bl,'data-en'),bluf_fr:at(bl,'data-fr')};
+    });
+  }).catch(function(){return [];});
+}
+// Editions missing from stories.json: the latest listing, plus every day between the
+// end of the record and the start of that listing (a day with no edition adds nothing).
+function missingDates(base,listing){
+  var have={},last='',want={};
+  base.forEach(function(s){have[s.date]=1;if(s.date>last)last=s.date;});
+  var listed=listing.map(function(e){return e.date;}).filter(function(d){return /^\d{4}-\d{2}-\d{2}$/.test(d);}).sort();
+  listed.forEach(function(d){if(!have[d])want[d]=1;});
+  var end=listed[0]||new Date().toISOString().slice(0,10);
+  if(last){
+    for(var d=new Date(last+'T12:00:00Z');;){
+      d.setUTCDate(d.getUTCDate()+1);
+      var iso=d.toISOString().slice(0,10);
+      if(iso>end)break;
+      want[iso]=1;
+    }
+  }
+  return Object.keys(want).sort();
+}
+Promise.all([
+  fetch('/brief/archive-data/stories.json').then(function(r){return r.json();}),
+  fetch('/brief/archive.json').then(function(r){return r.json();}).catch(function(){return [];})
+]).then(function(got){
+  STORIES=got[0];
   try{var s=localStorage.getItem('js-lang');if(s==='fr')setLang('fr');}catch(e){}
   render();
+  return Promise.resolve().then(function(){
+    return Promise.all(missingDates(got[0],got[1]).map(readEdition));
+  }).then(function(lists){
+    var fresh=Array.prototype.concat.apply([],lists);
+    if(fresh.length){STORIES=STORIES.concat(fresh);render();}
+  }).catch(function(){}); // the record is already on screen: never replace it with an error
 }).catch(function(){
   document.getElementById('dash').innerHTML='<div class="loading">Archive unavailable — view the <a href="/brief/" style="color:var(--gold)">Brief archive</a>.</div>';
 });
