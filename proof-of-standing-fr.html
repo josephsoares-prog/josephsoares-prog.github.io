@@ -393,15 +393,16 @@ footer .fl a{display:inline-flex;align-items:center;min-height:44px;text-underli
     if(!n.value.trim()){bad(n,'Veuillez entrer votre nom.');first=n;}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.value.trim())){bad(m,'Veuillez entrer une adresse courriel, comme nom@exemple.com.');first=first||m;}
     if(first){first.focus();return;}
+    function say(x){st.textContent=x;st.scrollIntoView({block:'center'});}
     var ok='Merci. Nous avons bien reçu votre message et nous vous répondrons pour fixer un appel.';
-    if(f.elements.fax.value){st.textContent=ok;f.reset();return;}
+    if(f.elements.fax.value){say(ok);f.reset();return;}
     var b=f.querySelector('button');b.disabled=true;st.textContent='Envoi en cours\u2026';
     var q=new URLSearchParams(location.search);
     fetch('https://hook.us2.make.com/rxsv42jgqiaaoyjxgmoqd31s1ojlqtkq',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
       form_type:'pos_home',name:n.value.trim(),email:m.value.trim(),organization:f.elements.site.value.trim(),subject:need.options[need.selectedIndex].text+(f.elements.msg.value.trim()?': '+f.elements.msg.value.trim():''),
       lang:'fr',page_url:location.href,referrer:document.referrer,utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',submitted_at:new Date().toISOString()})})
-    .then(function(r){if(!r.ok)throw 0;st.textContent=ok;f.reset();if(!window.__nc&&window.gtag)gtag('event','generate_lead',{form:'pos_home'});})
-    .catch(function(){st.textContent='Votre message n’est pas parti. Veuillez appuyer de nouveau sur Envoyer.';})
+    .then(function(r){if(!r.ok)throw 0;f.reset();say(ok);if(!window.__nc&&window.gtag)gtag('event','generate_lead',{form:'pos_home'});})
+    .catch(function(){say('Votre message n’est pas parti. Veuillez appuyer de nouveau sur Envoyer.');})
     .then(function(){b.disabled=false;});
   });
 })();
