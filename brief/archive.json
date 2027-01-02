@@ -1,5 +1,12 @@
 [
     {
+        "date": "2027-01-02",
+        "url": "/brief/2027-01-02.html",
+        "headlineEn": "Iran Declares Gulf Oil Terminals Off Limits to Tankers From This Morning",
+        "headlineFr": "L’Iran interdit aux pétroliers les terminaux du Golfe dès ce matin",
+        "count": 19
+    },
+    {
         "date": "2027-01-01",
         "url": "/brief/2027-01-01.html",
         "headlineEn": "US and Israel Launch New Strikes on Iran, and Tehran Fires Missiles at Israel",
@@ -39,13 +46,6 @@
         "url": "/brief/2026-12-15.html",
         "headlineEn": "Trump and Xi Head Into Decisive G20 Dinner as AI Governance Joins Trade Truce on the Agenda",
         "headlineFr": "Trump et Xi s’apprêtent à un dîner décisif au G20, la gouvernance de l’IA s’ajoutant à la trêve commerciale à l’ordre du jour",
-        "count": 12
-    },
-    {
-        "date": "2026-12-14",
-        "url": "/brief/2026-12-14.html",
-        "headlineEn": "G20 Opens in Miami as Xi Arrives for Fourth Trump Meeting of 2026, Trade Truce in Focus",
-        "headlineFr": "Le G20 s’ouvre à Miami, Xi arrive pour sa quatrième rencontre avec Trump en 2026, la trêve commerciale au centre des discussions",
         "count": 12
     }
 ]
