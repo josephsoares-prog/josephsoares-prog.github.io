@@ -905,4 +905,20 @@
   <url><loc>https://josephsoares.com/brief/2026-12-17.html</loc><lastmod>2026-12-17</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
   <url><loc>https://josephsoares.com/brief/2026-12-18.html</loc><lastmod>2026-12-18</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
   <url><loc>https://josephsoares.com/brief/2026-12-21.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url>
+    <loc>https://josephsoares.com/request-a-meeting.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josephsoares.com/request-a-meeting.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://josephsoares.com/demander-une-rencontre.html"/>
+  </url>
+  <url>
+    <loc>https://josephsoares.com/demander-une-rencontre.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josephsoares.com/request-a-meeting.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://josephsoares.com/demander-une-rencontre.html"/>
+  </url>
 </urlset>

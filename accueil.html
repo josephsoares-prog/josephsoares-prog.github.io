@@ -329,10 +329,10 @@
       <p class="lead">J’ai travaillé au <b>Cabinet du premier ministre du Canada</b> pendant la crise financière de 2008, puis j’ai été <b>chef de cabinet au Sénat du Canada pendant la pandémie</b>. Aujourd’hui, j’accompagne un petit nombre de propriétaires et de fondateurs dans les décisions qui les empêchent de dormir : une vente, une relève, un dossier gouvernemental, une crise.</p>
       <p class="lead" style="margin-top:14px">Vous arrivez avec la décision à prendre. Je vous aide à y voir clair et à ne la prendre qu’une fois.</p>
       <div class="btns">
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Réserver un appel de 30 minutes</a>
+        <a href="/demander-une-rencontre.html" class="btn btn-gold">Demander une rencontre</a>
         <a href="#chapter-one" class="btn btn-line">Lire le premier chapitre gratuitement</a>
       </div>
-      <p class="note">L’appel se fait par vidéo, dure 30 minutes et ne vous engage à rien.</p>
+      <p class="note">Il suffit de remplir un court formulaire. Je vous réponds par courriel, et cela ne vous engage à rien.</p>
     </div>
     <figure class="portrait">
       <img src="/images/joseph-soares-portrait.jpg?v=20260831" alt="Joseph Soares" width="800" height="667" loading="eager">
@@ -465,9 +465,9 @@
   <div class="wrap">
     <div class="eyebrow c">Commençons par en parler</div>
     <h2 class="h2">Vous avez une décision importante à prendre? Parlons-en.</h2>
-    <p class="lead">Trente minutes par vidéo. Vous m’exposez la situation, et je vous dis franchement si je peux vous aider.</p>
+    <p class="lead">Vous m’exposez la situation, et je vous dis franchement si je peux vous aider.</p>
     <div class="btns">
-      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener" class="btn btn-gold">Réserver un appel de 30 minutes</a>
+      <a href="/demander-une-rencontre.html" class="btn btn-gold">Demander une rencontre</a>
     </div>
   </div>
 </section>
@@ -483,7 +483,7 @@
         <h4>Explorer</h4>
         <a href="/livre.html">Livre</a>
         <a href="/abonnement.html">S’abonner</a>
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2RxjUsIlZxsw8shgQeGUaWKKCjPnUqxk0UYzIrCcEfub54NvqEg4YOIXOtB09t-M4fuD1NR5WT" target="_blank" rel="noopener">Réserver un appel</a>
+        <a href="/demander-une-rencontre.html">Demander une rencontre</a>
         <a href="/salle-de-presse.html">Salle de presse</a>
         <a href="mailto:info@josephsoares.com">info@josephsoares.com</a>
         <a href="https://www.linkedin.com/in/soaresjoseph/">LinkedIn</a>
@@ -519,7 +519,7 @@
   document.addEventListener('click',function(e){
     var a=e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(h.indexOf('calendar.google.com/calendar/appointments')>-1){ev('booking_click',{page:location.pathname});return;}
+    if(h.indexOf('/demander-une-rencontre.html')>-1){ev('booking_click',{page:location.pathname});return;}
     if(h==='#chapter-one'){ev('signup_scroll_click',{page:location.pathname});return;}
     if(a.hasAttribute('data-portal')){ev('subscribe_click',{link_url:h,page:location.pathname});return;}
     if(h.indexOf('/livre.html')>-1){ev('book_page_click',{page:location.pathname});return;}
